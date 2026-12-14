@@ -99,3 +99,12 @@ cd web; npm run dev
 Екран «Записати» (`/log`, посилання в блоці «Поза меню»): пошук продукту або ручний запис — лише назва і, за бажанням, вага. «Твоє звичне» і «Як учора» — повтор одним дотиком.
 
 Штрихкод і фото поки **не підключені** (на екрані позначені «Скоро»). Код готовий і лежить у `web/src/features/log` (`barcode-panel.tsx`, `photo-panel.tsx`) та API `/api/food/barcode` (Open Food Facts) і `/api/food/recognize` (Gemini, ключ `GEMINI_API_KEY` у `web/.env.local`).
+
+## Деплой на Vercel
+
+1. Import репозиторію, **Root Directory: `web`**.
+2. **Storage → Upstash (Redis) → Create** і підключи до проєкту (безкоштовний план). Vercel сам додасть `KV_REST_API_URL` і `KV_REST_API_TOKEN` — у них зберігається вся база. Без цього на Vercel вхід не працюватиме: файлова система там лише для читання.
+3. **Settings → Environment Variables**: `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`, `CRON_SECRET` (шаблон — `web/.env.example`).
+4. Redeploy.
+
+Нагадування: на безкоштовному тарифі Hobby cron працює раз на день (`web/vercel.json`, 06:00 UTC = 08:00 за Києвом). Для точного часу кожного користувача додай безкоштовний зовнішній cron (наприклад cron-job.org) кожні 15 хв на `GET https://<домен>/api/cron/notify` із заголовком `Authorization: Bearer <CRON_SECRET>`.
