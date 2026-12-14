@@ -1,0 +1,3372 @@
+{
+  "_about": "Вихідні рецепти. Вага інгредієнтів — у грамах сирого продукту на ВЕСЬ рецепт (servings порцій). Інгредієнт без g — «за смаком», у КБЖВ не враховується. КБЖВ, дієти, алергени, джерело білка і теги рахує scripts/build-recipes.mjs → data/recipes.computed.json. meal: breakfast | lunch | dinner | snack.",
+  "recipes": [
+    {
+      "id": "omelet_spinach_feta",
+      "name": "Омлет зі шпинатом і фетою",
+      "cuisine": "european",
+      "meal": ["breakfast", "dinner"],
+      "servings": 1, "time_min": 12, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 100 }, { "id": "egg_white", "g": 60 }, { "id": "spinach", "g": 50 },
+        { "id": "feta", "g": 20 }, { "id": "tomato", "g": 80 }, { "id": "olive_oil", "g": 3 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Збий яйця з білками, посоли й поперчи.",
+        "На сковороді з краплею олії 1 хв прогрій шпинат, поки не зм'якне.",
+        "Залий яєчною сумішшю, розкриши фету, накрий кришкою і готуй 5–6 хв на слабкому вогні.",
+        "Подавай з нарізаним помідором."
+      ]
+    },
+    {
+      "id": "baked_syrnyky",
+      "name": "Сирники в духовці з йогуртом",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_2", "g": 180 }, { "id": "egg", "g": 50 }, { "id": "oats", "g": 30 },
+        { "id": "greek_yogurt", "g": 50 }, { "id": "cinnamon" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Подрібни пластівці в борошно (блендер або кавомолка).",
+        "Розімни сир виделкою, додай яйце, вівсяне борошно, дрібку солі й кориці, перемішай.",
+        "Сформуй 5–6 сирників мокрими руками, виклади на пергамент.",
+        "Запікай 20 хв при 190 °C, перевернувши на середині.",
+        "Подавай з грецьким йогуртом."
+      ]
+    },
+    {
+      "id": "overnight_oats_berries",
+      "name": "Лінива вівсянка з йогуртом і лохиною",
+      "cuisine": "modern",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oats", "g": 40 }, { "id": "greek_yogurt", "g": 170 }, { "id": "milk_1_5", "g": 80 },
+        { "id": "chia", "g": 5 }, { "id": "blueberry", "g": 80 }, { "id": "cinnamon" }
+      ],
+      "steps": [
+        "У банці змішай пластівці, чіа, йогурт і молоко.",
+        "Зверху поклади ягоди, закрий кришкою.",
+        "Залиш у холодильнику на ніч (мінімум 4 год). Зранку перемішай — готово."
+      ]
+    },
+    {
+      "id": "buckwheat_egg_breakfast",
+      "name": "Гречка з яйцями та огірком",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast", "lunch"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "buckwheat", "g": 50 }, { "id": "egg", "g": 100 }, { "id": "cucumber", "g": 100 },
+        { "id": "herbs", "g": 10 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари гречку (1:2 з водою) 15 хв під кришкою.",
+        "Яйця звари 7 хв (рідкувато-кремовий жовток) або зроби пашот.",
+        "Виклади гречку, яйця, нарізаний огірок і зелень."
+      ]
+    },
+    {
+      "id": "yogurt_bowl_strawberry",
+      "name": "Йогуртовий боул з полуницею і горіхами",
+      "cuisine": "modern",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "greek_yogurt", "g": 200 }, { "id": "strawberry", "g": 100 },
+        { "id": "walnuts", "g": 10 }, { "id": "honey", "g": 8 }
+      ],
+      "steps": [
+        "Виклади йогурт у миску.",
+        "Зверху — нарізану полуницю й подрібнені горіхи.",
+        "Полий медом."
+      ]
+    },
+    {
+      "id": "avocado_egg_toast",
+      "name": "Тост з авокадо і яйцями",
+      "cuisine": "modern",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 60 }, { "id": "avocado", "g": 40 }, { "id": "egg", "g": 100 },
+        { "id": "tomato", "g": 50 }, { "id": "lemon_juice", "g": 5 }, { "id": "salt" }, { "id": "chili" }
+      ],
+      "steps": [
+        "Підсуши хліб у тостері або на сухій сковороді.",
+        "Розімни авокадо з лимонним соком і сіллю, намаж на тости.",
+        "Зверху — яйця (варені, пашот або яєчня без олії) і скибочки помідора, присип чилі."
+      ]
+    },
+    {
+      "id": "shakshuka_feta",
+      "name": "Шакшука з фетою",
+      "cuisine": "middle_east",
+      "meal": ["breakfast", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 100 }, { "id": "tomato_canned", "g": 200 }, { "id": "bell_pepper", "g": 100 },
+        { "id": "onion", "g": 50 }, { "id": "garlic", "g": 5 }, { "id": "olive_oil", "g": 5 },
+        { "id": "feta", "g": 20 }, { "id": "paprika" }, { "id": "cumin" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж на олії цибулю і перець 5 хв, додай часник, паприку й зіру.",
+        "Влий томати, посоли, туши 8–10 хв, поки соус не загусне.",
+        "Зроби дві ямки, розбий у них яйця, накрий кришкою на 5–6 хв.",
+        "Присип розкришеною фетою."
+      ]
+    },
+    {
+      "id": "savory_cottage_bowl",
+      "name": "Солоний сир з овочами і зеленню",
+      "cuisine": "modern",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 7, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_5", "g": 180 }, { "id": "cucumber", "g": 100 }, { "id": "tomato", "g": 100 },
+        { "id": "herbs", "g": 10 }, { "id": "garlic", "g": 2 }, { "id": "bread_wholegrain", "g": 30 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Змішай сир з дрібно нарізаною зеленню, часником, сіллю й перцем.",
+        "Наріж огірок і помідор.",
+        "Подавай з шматочком цільнозернового хліба."
+      ]
+    },
+    {
+      "id": "oat_banana_pancakes",
+      "name": "Вівсяні панкейки з бананом",
+      "cuisine": "modern",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oats", "g": 40 }, { "id": "banana", "g": 60 }, { "id": "egg", "g": 50 },
+        { "id": "egg_white", "g": 90 }, { "id": "greek_yogurt", "g": 60 },
+        { "id": "baking_powder" }, { "id": "cinnamon" }
+      ],
+      "steps": [
+        "Збий блендером пластівці, банан, яйце, білки, дрібку розпушувача й кориці.",
+        "Дай тісту постояти 5 хв.",
+        "Смаж невеликі панкейки на антипригарній сковороді без олії по 1–2 хв з кожного боку.",
+        "Подавай з грецьким йогуртом."
+      ]
+    },
+    {
+      "id": "frittata_broccoli_turkey",
+      "name": "Фрітата з броколі та індичкою",
+      "cuisine": "european",
+      "meal": ["breakfast", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 100 }, { "id": "egg_white", "g": 60 }, { "id": "broccoli", "g": 100 },
+        { "id": "turkey_breast", "g": 60 }, { "id": "parmesan", "g": 10 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Індичку наріж дрібними кубиками, броколі розбери на суцвіття.",
+        "Обсмаж індичку 4 хв на сухій антипригарній сковороді, додай броколі й 2 ст. л. води, накрий на 3 хв.",
+        "Залий збитими яйцями з білками, присип тертим сиром.",
+        "Готуй під кришкою 6–8 хв на слабкому вогні або допечи 8 хв у духовці при 180 °C."
+      ]
+    },
+    {
+      "id": "salmon_cottage_toast",
+      "name": "Тост з лососем і сирним кремом",
+      "cuisine": "european",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 7, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 60 }, { "id": "smoked_salmon", "g": 60 }, { "id": "cottage_5", "g": 50 },
+        { "id": "cucumber", "g": 50 }, { "id": "herbs", "g": 5 }, { "id": "lemon_juice", "g": 5 }
+      ],
+      "steps": [
+        "Збий сир з лимонним соком і кропом до кремової текстури.",
+        "Намаж на підсушені тости.",
+        "Зверху — скибочки огірка і лосося."
+      ]
+    },
+    {
+      "id": "chia_pudding",
+      "name": "Чіа-пудинг з йогуртом і полуницею",
+      "cuisine": "modern",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chia", "g": 25 }, { "id": "milk_1_5", "g": 200 }, { "id": "greek_yogurt", "g": 100 },
+        { "id": "strawberry", "g": 80 }
+      ],
+      "steps": [
+        "Змішай чіа з молоком, через 10 хв перемішай ще раз.",
+        "Постав у холодильник на 3 год або на ніч.",
+        "Виклади шарами з йогуртом і полуницею."
+      ]
+    },
+    {
+      "id": "tofu_scramble",
+      "name": "Скрембл з тофу і грибами",
+      "cuisine": "modern",
+      "meal": ["breakfast", "dinner"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tofu", "g": 150 }, { "id": "mushrooms", "g": 80 }, { "id": "spinach", "g": 50 },
+        { "id": "onion", "g": 30 }, { "id": "olive_oil", "g": 5 }, { "id": "bread_wholegrain", "g": 40 },
+        { "id": "curry" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж на олії цибулю і гриби 5 хв.",
+        "Розкриши тофу руками, додай на сковороду з куркумою, сіллю й перцем.",
+        "Через 3 хв вмішай шпинат, прогрій до м'якості.",
+        "Подавай з хлібом."
+      ]
+    },
+    {
+      "id": "cottage_casserole_apple",
+      "name": "Сирна запіканка з яблуком",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast", "snack"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_2", "g": 600 }, { "id": "egg", "g": 100 }, { "id": "oats", "g": 40 },
+        { "id": "greek_yogurt", "g": 100 }, { "id": "apple", "g": 150 }, { "id": "honey", "g": 20 },
+        { "id": "cinnamon" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Змішай сир, яйця, йогурт, подрібнені пластівці, мед і дрібку солі (для ніжності — збий блендером).",
+        "Вмішай яблуко, нарізане дрібним кубиком, і корицю.",
+        "Виклади у форму з пергаментом, запікай 35–40 хв при 180 °C.",
+        "Дай охолонути 10 хв — так легше нарізати. Зберігається в холодильнику 3 дні."
+      ]
+    },
+
+    {
+      "id": "chicken_buckwheat_broccoli",
+      "name": "Курка з гречкою і броколі",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 150 }, { "id": "buckwheat", "g": 60 }, { "id": "broccoli", "g": 150 },
+        { "id": "olive_oil", "g": 5 }, { "id": "paprika" }, { "id": "garlic", "g": 3 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари гречку.",
+        "Філе натри паприкою, сіллю, часником; обсмаж на олії по 5–6 хв з кожного боку.",
+        "Броколі звари на пару 5 хв (має лишитися хрусткою).",
+        "Подавай разом, курку наріж скибками."
+      ]
+    },
+    {
+      "id": "turkey_bulgur_bowl",
+      "name": "Булгур-боул з індичкою і йогуртовим соусом",
+      "cuisine": "middle_east",
+      "meal": ["lunch"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "turkey_breast", "g": 150 }, { "id": "bulgur", "g": 60 }, { "id": "cucumber", "g": 100 },
+        { "id": "tomato", "g": 100 }, { "id": "greek_yogurt", "g": 50 }, { "id": "herbs", "g": 10 },
+        { "id": "olive_oil", "g": 5 }, { "id": "garlic", "g": 2 }, { "id": "cumin" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Залий булгур окропом 1:2, накрий на 15 хв.",
+        "Індичку наріж смужками, обсмаж на олії із зірою 6–7 хв.",
+        "Соус: йогурт + дрібно тертий часник + зелень + сіль.",
+        "Збери боул: булгур, індичка, огірок, помідор, соус зверху."
+      ]
+    },
+    {
+      "id": "red_lentil_soup",
+      "name": "Суп-пюре з червоної сочевиці",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lentils_red", "g": 250 }, { "id": "carrot", "g": 150 }, { "id": "onion", "g": 100 },
+        { "id": "tomato_canned", "g": 400 }, { "id": "garlic", "g": 10 }, { "id": "olive_oil", "g": 15 },
+        { "id": "lemon_juice", "g": 20 }, { "id": "cumin" }, { "id": "paprika" }, { "id": "salt" }, { "id": "water" }
+      ],
+      "steps": [
+        "Обсмаж на олії цибулю і моркву 5 хв, додай часник, зіру, паприку.",
+        "Додай промиту сочевицю, томати й 1,2 л води.",
+        "Вари 20 хв, поки сочевиця не розвариться.",
+        "Збий блендером, посоли, додай лимонний сік."
+      ]
+    },
+    {
+      "id": "chicken_veg_soup",
+      "name": "Курячий суп з овочами",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 500 }, { "id": "potato", "g": 300 }, { "id": "carrot", "g": 150 },
+        { "id": "onion", "g": 100 }, { "id": "celery", "g": 100 }, { "id": "herbs", "g": 20 },
+        { "id": "bay_leaf" }, { "id": "black_pepper" }, { "id": "salt" }, { "id": "water" }
+      ],
+      "steps": [
+        "Залий філе 2 л холодної води, доведи до кипіння, зніми піну, вари 20 хв.",
+        "Вийми курку, наріж шматочками.",
+        "У бульйон додай картоплю, моркву, цибулю і селеру кубиками, лавровий лист; вари 15 хв.",
+        "Поверни курку, посоли, поперчи, додай зелень."
+      ]
+    },
+    {
+      "id": "tuna_chickpea_salad",
+      "name": "Салат з тунцем і нутом",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tuna_canned", "g": 120 }, { "id": "chickpeas_cooked", "g": 120 }, { "id": "cucumber", "g": 100 },
+        { "id": "tomato", "g": 100 }, { "id": "onion", "g": 30 }, { "id": "olive_oil", "g": 7 },
+        { "id": "lemon_juice", "g": 15 }, { "id": "herbs", "g": 5 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Промий нут, злий рідину з тунця.",
+        "Наріж огірок, помідори, червону цибулю тонкими півкільцями.",
+        "Змішай все із зеленню, заправ олією, лимонним соком, сіллю і перцем."
+      ]
+    },
+    {
+      "id": "beef_stir_fry_rice",
+      "name": "Яловичина стір-фрай з овочами і рисом",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "medium",
+      "ingredients": [
+        { "id": "beef_lean", "g": 150 }, { "id": "rice", "g": 50 }, { "id": "bell_pepper", "g": 100 },
+        { "id": "broccoli", "g": 100 }, { "id": "soy_sauce", "g": 15 }, { "id": "garlic", "g": 5 },
+        { "id": "ginger", "g": 5 }, { "id": "olive_oil", "g": 5 }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Яловичину наріж тонкими смужками поперек волокон.",
+        "На дуже гарячій сковороді з олією обсмаж м'ясо 2–3 хв, вийми.",
+        "Обсмаж перець і броколі 3–4 хв, додай часник та імбир.",
+        "Поверни м'ясо, влий соєвий соус, перемішай 1 хв. Подавай з рисом."
+      ]
+    },
+    {
+      "id": "borscht_beef",
+      "name": "Борщ з яловичиною (легкий)",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 6, "time_min": 90, "difficulty": "medium",
+      "ingredients": [
+        { "id": "beef_lean", "g": 400 }, { "id": "beetroot", "g": 300 }, { "id": "cabbage", "g": 300 },
+        { "id": "potato", "g": 300 }, { "id": "carrot", "g": 100 }, { "id": "onion", "g": 100 },
+        { "id": "tomato_paste", "g": 40 }, { "id": "olive_oil", "g": 10 }, { "id": "garlic", "g": 10 },
+        { "id": "lemon_juice", "g": 15 }, { "id": "sour_cream_15", "g": 90 }, { "id": "herbs", "g": 20 },
+        { "id": "bay_leaf" }, { "id": "salt" }, { "id": "black_pepper" }, { "id": "water" }
+      ],
+      "steps": [
+        "Залий яловичину 2,5 л води, вари 50–60 хв, знімаючи піну. Вийми м'ясо і наріж.",
+        "Додай у бульйон картоплю кубиками, через 10 хв — нашатковану капусту.",
+        "Паралельно на олії протуши буряк, моркву й цибулю 10 хв, додай томатну пасту і лимонний сік.",
+        "Переклади засмажку в каструлю, поверни м'ясо, лавровий лист; вари ще 10 хв.",
+        "Наприкінці — часник і зелень. Подавай із ложкою сметани (15 г на порцію)."
+      ]
+    },
+    {
+      "id": "turkey_meatballs_tomato",
+      "name": "Тефтелі з індички в томатному соусі",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 3, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "turkey_mince", "g": 450 }, { "id": "egg", "g": 50 }, { "id": "onion", "g": 80 },
+        { "id": "oats", "g": 30 }, { "id": "tomato_canned", "g": 400 }, { "id": "garlic", "g": 5 },
+        { "id": "herbs", "g": 10 }, { "id": "italian_herbs" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Змішай фарш, яйце, дрібно натерту цибулю, пластівці, сіль і перець. Сформуй 12–15 тефтелей.",
+        "Доведи томати з часником і травами до кипіння у широкій сковороді.",
+        "Виклади тефтелі в соус, накрий і туши 20 хв, раз перевернувши.",
+        "Присип зеленню. Гарнір — на вибір (гречка, булгур, овочі)."
+      ]
+    },
+    {
+      "id": "salmon_quinoa_bowl",
+      "name": "Боул з лососем і кіноа",
+      "cuisine": "modern",
+      "meal": ["lunch"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "salmon", "g": 120 }, { "id": "quinoa", "g": 50 }, { "id": "spinach", "g": 50 },
+        { "id": "cucumber", "g": 100 }, { "id": "avocado", "g": 30 }, { "id": "soy_sauce", "g": 10 },
+        { "id": "lemon_juice", "g": 10 }, { "id": "sesame", "g": 3 }
+      ],
+      "steps": [
+        "Промий кіноа, звари 15 хв у воді 1:2.",
+        "Лосось запечи 12–14 хв при 200 °C або обсмаж на сухій сковороді шкірою вниз.",
+        "Збери боул: кіноа, шпинат, огірок, авокадо, лосось.",
+        "Полий сумішшю соєвого соусу й лимонного соку, присип кунжутом."
+      ]
+    },
+    {
+      "id": "chicken_pasta_zucchini",
+      "name": "Цільнозернова паста з куркою і цукіні",
+      "cuisine": "italian",
+      "meal": ["lunch"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 130 }, { "id": "pasta_wholegrain", "g": 60 }, { "id": "tomato_canned", "g": 150 },
+        { "id": "zucchini", "g": 100 }, { "id": "parmesan", "g": 10 }, { "id": "garlic", "g": 5 },
+        { "id": "olive_oil", "g": 5 }, { "id": "italian_herbs" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Відвари пасту до al dente.",
+        "Курку наріж кубиками, обсмаж на олії 5 хв.",
+        "Додай цукіні й часник, через 3 хв — томати й трави, туши 5 хв.",
+        "Змішай з пастою, присип тертим сиром."
+      ]
+    },
+    {
+      "id": "chickpea_spinach_curry",
+      "name": "Каррі з нуту і шпинату",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chickpeas_cooked", "g": 150 }, { "id": "tomato_canned", "g": 200 }, { "id": "spinach", "g": 100 },
+        { "id": "onion", "g": 60 }, { "id": "greek_yogurt", "g": 80 }, { "id": "garlic", "g": 5 },
+        { "id": "ginger", "g": 5 }, { "id": "olive_oil", "g": 5 }, { "id": "curry" }, { "id": "cumin" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж цибулю на олії 4 хв, додай часник, імбир, каррі й зіру на 1 хв.",
+        "Додай нут і томати, туши 10 хв.",
+        "Вмішай шпинат до м'якості.",
+        "Подавай з ложкою грецького йогурту зверху."
+      ]
+    },
+    {
+      "id": "shrimp_zucchini_noodles",
+      "name": "Креветки з локшиною з цукіні",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "shrimp", "g": 180 }, { "id": "zucchini", "g": 300 }, { "id": "tomato", "g": 100 },
+        { "id": "garlic", "g": 5 }, { "id": "olive_oil", "g": 7 }, { "id": "parmesan", "g": 10 },
+        { "id": "lemon_juice", "g": 10 }, { "id": "chili" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Наріж цукіні довгою соломкою (спіралізатор або овочечистка).",
+        "На олії обсмаж часник і чилі 30 с, додай креветки на 2–3 хв.",
+        "Додай черрі навпіл і цукіні, прогрій 2 хв — локшина має лишитися пружною.",
+        "Збризни лимонним соком, присип тертим сиром."
+      ]
+    },
+    {
+      "id": "stuffed_peppers_turkey",
+      "name": "Фаршировані перці з індичкою",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 2, "time_min": 60, "difficulty": "medium",
+      "ingredients": [
+        { "id": "bell_pepper", "g": 300 }, { "id": "turkey_mince", "g": 250 }, { "id": "rice", "g": 40 },
+        { "id": "onion", "g": 50 }, { "id": "carrot", "g": 50 }, { "id": "tomato_canned", "g": 200 },
+        { "id": "herbs", "g": 10 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Рис відвари до напівготовності (8 хв).",
+        "Змішай фарш, рис, терті цибулю й моркву, сіль, перець.",
+        "Зріж верхівки перців, очисти від насіння, нафаршируй.",
+        "Постав у каструлю, залий томатами з 200 мл води, туши під кришкою 35–40 хв.",
+        "Подавай із зеленню."
+      ]
+    },
+    {
+      "id": "pork_braised_cabbage",
+      "name": "Свиняча вирізка з тушкованою капустою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pork_tenderloin", "g": 150 }, { "id": "cabbage", "g": 250 }, { "id": "carrot", "g": 50 },
+        { "id": "onion", "g": 50 }, { "id": "tomato_paste", "g": 15 }, { "id": "olive_oil", "g": 5 },
+        { "id": "bay_leaf" }, { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Наріж вирізку медальйонами 2 см, натри паприкою й сіллю.",
+        "Обсмаж на олії по 3 хв з боків, вийми.",
+        "На тій самій сковороді протуши цибулю, моркву й капусту з томатною пастою і 100 мл води 15 хв.",
+        "Поклади м'ясо зверху, накрий і доведи 8 хв."
+      ]
+    },
+    {
+      "id": "chicken_lavash_wrap",
+      "name": "Ролл у лаваші з куркою і йогуртом",
+      "cuisine": "modern",
+      "meal": ["lunch", "snack"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lavash", "g": 60 }, { "id": "chicken_breast", "g": 120 }, { "id": "greek_yogurt", "g": 40 },
+        { "id": "cucumber", "g": 60 }, { "id": "tomato", "g": 60 }, { "id": "lettuce", "g": 30 },
+        { "id": "garlic", "g": 2 }, { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Курку з паприкою і сіллю обсмаж на сухій сковороді або грилі, наріж смужками.",
+        "Соус: йогурт + часник + сіль.",
+        "Розклади на лаваші соус, салат, огірок, помідор і курку, щільно скрути.",
+        "За бажання підрум'ян ролл 1 хв на сухій сковороді."
+      ]
+    },
+    {
+      "id": "buckwheat_mushrooms_egg",
+      "name": "Гречка з печерицями і яйцями",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "buckwheat", "g": 60 }, { "id": "mushrooms", "g": 200 }, { "id": "onion", "g": 50 },
+        { "id": "egg", "g": 100 }, { "id": "olive_oil", "g": 5 }, { "id": "herbs", "g": 5 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари гречку.",
+        "Обсмаж цибулю і печериці на олії до рум'яності, 8–10 хв.",
+        "Вмішай гречку в гриби.",
+        "Подавай з вареними яйцями й зеленню."
+      ]
+    },
+
+    {
+      "id": "baked_cod_vegetables",
+      "name": "Тріска, запечена з овочами",
+      "cuisine": "european",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cod", "g": 200 }, { "id": "zucchini", "g": 150 }, { "id": "bell_pepper", "g": 100 },
+        { "id": "tomato", "g": 100 }, { "id": "olive_oil", "g": 7 }, { "id": "lemon_juice", "g": 15 },
+        { "id": "italian_herbs" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Наріж овочі, перемішай з половиною олії, сіллю і травами, виклади у форму.",
+        "Зверху — філе тріски, збризни рештою олії й лимонним соком.",
+        "Запікай 18–20 хв при 200 °C."
+      ]
+    },
+    {
+      "id": "steamed_trout_broccoli",
+      "name": "Форель на пару з броколі",
+      "cuisine": "european",
+      "meal": ["dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "trout", "g": 170 }, { "id": "broccoli", "g": 200 }, { "id": "lemon_juice", "g": 10 },
+        { "id": "herbs", "g": 5 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Посоли й поперчи форель, збризни лимонним соком.",
+        "Готуй на пару (пароварка, мультиварка або друшляк над каструлею) 12–15 хв.",
+        "Броколі додай у пароварку на останні 6 хв.",
+        "Присип кропом."
+      ]
+    },
+    {
+      "id": "chicken_cauliflower_bake",
+      "name": "Курка, запечена з цвітною капустою під сиром",
+      "cuisine": "european",
+      "meal": ["dinner"],
+      "servings": 1, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 150 }, { "id": "cauliflower", "g": 250 }, { "id": "greek_yogurt", "g": 50 },
+        { "id": "parmesan", "g": 15 }, { "id": "garlic", "g": 5 }, { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Цвітну капусту розбери на суцвіття, відвари 3 хв.",
+        "Курку наріж кубиками, змішай з йогуртом, часником, паприкою і сіллю.",
+        "Виклади у форму курку й капусту, присип тертим сиром.",
+        "Запікай 22–25 хв при 200 °C."
+      ]
+    },
+    {
+      "id": "steamed_turkey_cutlets_slaw",
+      "name": "Парові котлети з індички та капустяний салат",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "turkey_mince", "g": 180 }, { "id": "zucchini", "g": 80 }, { "id": "egg_white", "g": 30 },
+        { "id": "onion", "g": 30 }, { "id": "cabbage", "g": 150 }, { "id": "carrot", "g": 50 },
+        { "id": "lemon_juice", "g": 10 }, { "id": "olive_oil", "g": 5 }, { "id": "herbs", "g": 5 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Цукіні й цибулю натри дрібно, віджми зайву рідину.",
+        "Змішай з фаршем, білком, сіллю й перцем; сформуй 4 котлети.",
+        "Готуй на пару 20 хв (або запечи 20 хв при 190 °C).",
+        "Салат: тонко нашаткуй капусту й моркву, пом'якни руками з сіллю, заправ олією, лимонним соком, зеленню."
+      ]
+    },
+    {
+      "id": "squid_vegetables",
+      "name": "Кальмари з овочами в соєвому соусі",
+      "cuisine": "asian",
+      "meal": ["dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "medium",
+      "ingredients": [
+        { "id": "squid", "g": 200 }, { "id": "bell_pepper", "g": 100 }, { "id": "onion", "g": 50 },
+        { "id": "zucchini", "g": 100 }, { "id": "soy_sauce", "g": 10 }, { "id": "garlic", "g": 3 },
+        { "id": "olive_oil", "g": 5 }
+      ],
+      "steps": [
+        "Очищені тушки кальмара наріж кільцями.",
+        "Обсмаж на олії цибулю, перець і цукіні 4–5 хв.",
+        "Додай кальмари й часник — рівно на 2 хв (довше — стануть гумовими).",
+        "Влий соєвий соус, перемішай і зніми з вогню."
+      ]
+    },
+    {
+      "id": "tofu_stir_fry_rice",
+      "name": "Тофу стір-фрай з броколі та рисом",
+      "cuisine": "asian",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tofu", "g": 180 }, { "id": "broccoli", "g": 150 }, { "id": "bell_pepper", "g": 100 },
+        { "id": "rice", "g": 35 }, { "id": "soy_sauce", "g": 15 }, { "id": "garlic", "g": 5 },
+        { "id": "ginger", "g": 5 }, { "id": "sesame", "g": 5 }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Тофу обсуши паперовим рушником, наріж кубиками, обсмаж на антипригарній сковороді до скоринки 6–8 хв.",
+        "Додай броколі, перець, часник, імбир і 2 ст. л. води, готуй 4 хв.",
+        "Влий соєвий соус, присип кунжутом. Подавай з рисом."
+      ]
+    },
+    {
+      "id": "beef_bean_chili",
+      "name": "Чилі з яловичиною і квасолею",
+      "cuisine": "mexican",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_lean", "g": 120 }, { "id": "kidney_beans_cooked", "g": 120 }, { "id": "tomato_canned", "g": 200 },
+        { "id": "onion", "g": 50 }, { "id": "bell_pepper", "g": 80 }, { "id": "olive_oil", "g": 5 },
+        { "id": "garlic", "g": 5 }, { "id": "cumin" }, { "id": "paprika" }, { "id": "chili" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж цибулю й перець на олії 4 хв.",
+        "Додай фарш, розбиваючи грудочки, смаж 5 хв; додай часник і спеції.",
+        "Влий томати, додай квасолю, туши 15 хв.",
+        "Посоли за смаком."
+      ]
+    },
+    {
+      "id": "hake_tomato_green_beans",
+      "name": "Хек у томатному соусі зі стручковою квасолею",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "hake", "g": 200 }, { "id": "tomato_canned", "g": 150 }, { "id": "onion", "g": 50 },
+        { "id": "carrot", "g": 50 }, { "id": "olive_oil", "g": 5 }, { "id": "green_beans", "g": 150 },
+        { "id": "bay_leaf" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Протуши на олії цибулю й моркву 5 хв, додай томати й лавровий лист.",
+        "Виклади шматки хека в соус, накрий і туши 12 хв.",
+        "Стручкову квасолю відвари 5 хв у підсоленій воді.",
+        "Подавай рибу з соусом і квасолею."
+      ]
+    },
+    {
+      "id": "warm_chicken_pumpkin_salad",
+      "name": "Теплий салат з куркою і запеченим гарбузом",
+      "cuisine": "european",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 130 }, { "id": "pumpkin", "g": 200 }, { "id": "lettuce", "g": 60 },
+        { "id": "feta", "g": 20 }, { "id": "olive_oil", "g": 7 }, { "id": "lemon_juice", "g": 10 },
+        { "id": "paprika" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Гарбуз наріж кубиками, змішай з 2 г олії й сіллю, запікай 25 хв при 200 °C.",
+        "Курку з паприкою обсмаж на сухій сковороді, наріж.",
+        "Змішай салатне листя, гарбуз, курку, розкриши фету.",
+        "Заправ рештою олії з лимонним соком."
+      ]
+    },
+    {
+      "id": "nicoise_light",
+      "name": "Легкий нісуаз з тунцем",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tuna_canned", "g": 100 }, { "id": "egg", "g": 100 }, { "id": "green_beans", "g": 150 },
+        { "id": "potato", "g": 100 }, { "id": "tomato", "g": 100 }, { "id": "olive_oil", "g": 7 },
+        { "id": "mustard", "g": 5 }, { "id": "lemon_juice", "g": 10 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари картоплю в мундирі 15 хв, яйця — 8 хв, стручкову квасолю — 5 хв.",
+        "Наріж картоплю, яйця й помідори.",
+        "Заправка: олія + гірчиця + лимонний сік + сіль, перець.",
+        "Виклади все на тарілку, зверху тунець, полий заправкою."
+      ]
+    },
+    {
+      "id": "eggplant_beef_stew",
+      "name": "Баклажани, тушковані з яловичим фаршем",
+      "cuisine": "georgian",
+      "meal": ["dinner", "lunch"],
+      "servings": 2, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "eggplant", "g": 400 }, { "id": "beef_lean", "g": 250 }, { "id": "onion", "g": 80 },
+        { "id": "tomato_canned", "g": 200 }, { "id": "garlic", "g": 5 }, { "id": "olive_oil", "g": 10 },
+        { "id": "herbs", "g": 10 }, { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Баклажани наріж кубиками, посоли, через 10 хв віджми.",
+        "Обсмаж на олії цибулю й фарш 6–7 хв.",
+        "Додай баклажани, часник, паприку, томати, 50 мл води; туши під кришкою 20 хв.",
+        "Присип зеленню."
+      ]
+    },
+
+    {
+      "id": "cottage_blueberries",
+      "name": "Сир з лохиною",
+      "cuisine": "ukrainian",
+      "meal": ["snack", "breakfast"],
+      "servings": 1, "time_min": 2, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_2", "g": 150 }, { "id": "blueberry", "g": 60 }, { "id": "cinnamon" }
+      ],
+      "steps": [
+        "Виклади сир, зверху ягоди, присип корицею."
+      ]
+    },
+    {
+      "id": "kefir_cocoa_smoothie",
+      "name": "Какао-смузі з кефіром і бананом",
+      "cuisine": "modern",
+      "meal": ["snack", "breakfast"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kefir_1", "g": 250 }, { "id": "cottage_2", "g": 50 }, { "id": "banana", "g": 60 },
+        { "id": "oats", "g": 15 }, { "id": "cocoa", "g": 5 }
+      ],
+      "steps": [
+        "Збий все блендером до однорідності.",
+        "Пий одразу — або залиш у холодильнику до 12 год."
+      ]
+    },
+    {
+      "id": "eggs_crudites",
+      "name": "Варені яйця з овочевими паличками",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 12, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 100 }, { "id": "cucumber", "g": 100 }, { "id": "bell_pepper", "g": 80 },
+        { "id": "salt" }, { "id": "paprika" }
+      ],
+      "steps": [
+        "Звари яйця 9 хв, охолоди в холодній воді.",
+        "Наріж овочі паличками.",
+        "Присип яйця паприкою і сіллю."
+      ]
+    },
+    {
+      "id": "light_hummus_veg",
+      "name": "Легкий хумус з йогуртом і овочами",
+      "cuisine": "middle_east",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chickpeas_cooked", "g": 60 }, { "id": "greek_yogurt", "g": 30 }, { "id": "lemon_juice", "g": 10 },
+        { "id": "olive_oil", "g": 3 }, { "id": "garlic", "g": 3 }, { "id": "carrot", "g": 80 },
+        { "id": "cucumber", "g": 80 }, { "id": "cumin" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Збий блендером нут, йогурт, лимонний сік, олію, часник, зіру й сіль; додай ложку води для кремовості.",
+        "Наріж моркву й огірок паличками для вмочування."
+      ]
+    },
+    {
+      "id": "apple_peanut_kefir",
+      "name": "Яблуко з арахісовою пастою і кефір",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "apple", "g": 130 }, { "id": "peanut_butter", "g": 10 }, { "id": "kefir_1", "g": 180 }
+      ],
+      "steps": [
+        "Наріж яблуко скибками, тонко намаж арахісовою пастою.",
+        "Запивай склянкою кефіру."
+      ]
+    },
+    {
+      "id": "tuna_toast",
+      "name": "Тост з тунцем і огірком",
+      "cuisine": "modern",
+      "meal": ["snack", "breakfast"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 40 }, { "id": "tuna_canned", "g": 80 }, { "id": "greek_yogurt", "g": 20 },
+        { "id": "cucumber", "g": 50 }, { "id": "herbs", "g": 3 }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Розімни тунець з йогуртом, зеленню й перцем.",
+        "Виклади на підсушений хліб, зверху — скибочки огірка."
+      ]
+    },
+    {
+      "id": "cocoa_yogurt_almonds",
+      "name": "Шоколадний грецький йогурт з мигдалем",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "greek_yogurt", "g": 170 }, { "id": "cocoa", "g": 5 }, { "id": "honey", "g": 5 },
+        { "id": "almonds", "g": 10 }
+      ],
+      "steps": [
+        "Вмішай какао і мед у йогурт до однорідності.",
+        "Присип подрібненим мигдалем."
+      ]
+    },
+    {
+      "id": "turkey_lettuce_rolls",
+      "name": "Рулетики з індички в листі салату",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "turkey_breast", "g": 100 }, { "id": "lettuce", "g": 30 }, { "id": "cucumber", "g": 60 },
+        { "id": "mustard", "g": 5 }, { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Запечи філе індички з паприкою і сіллю 20 хв при 190 °C (можна зробити наперед на 2–3 дні).",
+        "Охолоди, наріж тонкими скибками.",
+        "Загорни в листя салату з огірковою соломкою і краплею гірчиці."
+      ]
+    },
+    {
+      "id": "baked_apple_cottage",
+      "name": "Печене яблуко з сиром",
+      "cuisine": "ukrainian",
+      "meal": ["snack", "breakfast"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "apple", "g": 200 }, { "id": "cottage_2", "g": 100 }, { "id": "honey", "g": 5 },
+        { "id": "cinnamon" }
+      ],
+      "steps": [
+        "Виріж серцевину яблука, не прорізаючи дно.",
+        "Наповни сиром, змішаним з медом і корицею.",
+        "Запікай 20–25 хв при 180 °C."
+      ]
+    },
+    {
+      "id": "fried_eggs_tomatoes",
+      "name": "Яєчня з помідорами і житнім хлібом",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast", "dinner"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 100 }, { "id": "tomato", "g": 150 }, { "id": "bread_rye", "g": 30 },
+        { "id": "sunflower_oil", "g": 3 }, { "id": "herbs", "g": 5 }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Наріж помідори кружальцями й обсмаж 2 хв на сковороді з краплею олії.",
+        "Розбий зверху яйця, посоли, накрий кришкою і готуй 3–4 хв, поки білок не схопиться.",
+        "Посип зеленню, подавай зі скибкою житнього хліба."
+      ]
+    },
+    {
+      "id": "millet_pumpkin_porridge",
+      "name": "Пшоняна каша з гарбузом",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "millet", "g": 50 }, { "id": "pumpkin", "g": 150 }, { "id": "milk_1_5", "g": 150 },
+        { "id": "honey", "g": 5 }, { "id": "butter", "g": 3 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Промий пшоно гарячою водою 2–3 рази — так піде гіркота.",
+        "Гарбуз наріж кубиками, залий 100 мл води й вари 10 хв.",
+        "Додай пшоно й молоко, дрібку солі та вари на слабкому вогні 15–18 хв, помішуючи.",
+        "Заправ маслом і медом, дай постояти під кришкою 5 хв."
+      ]
+    },
+    {
+      "id": "oatmeal_apple_cinnamon",
+      "name": "Вівсянка на молоці з яблуком і корицею",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oats", "g": 50 }, { "id": "milk_1_5", "g": 200 }, { "id": "apple", "g": 100 },
+        { "id": "walnuts", "g": 5 }, { "id": "cinnamon" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Довед молоко до кипіння, всип пластівці й дрібку солі.",
+        "Вари 4–5 хв, помішуючи.",
+        "Додай натерте яблуко й корицю, прогрій ще хвилину.",
+        "Посип подрібненими горіхами."
+      ]
+    },
+    {
+      "id": "lazy_vareniki",
+      "name": "Ліниві вареники зі сметаною",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 2, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_5", "g": 400 }, { "id": "egg", "g": 50 }, { "id": "flour_wheat", "g": 60 },
+        { "id": "sour_cream_15", "g": 60 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Розімни сир з яйцем і дрібкою солі, вмішай борошно — тісто має бути м'яким і трохи липким.",
+        "На підсипаному борошном столі розкачай джгутики завтовшки з палець і наріж шматочками по 2 см.",
+        "Кидай у підсолену воду, що кипить; після спливання вари 2 хв.",
+        "Подавай зі сметаною."
+      ]
+    },
+    {
+      "id": "egg_cheese_sandwiches",
+      "name": "Бутерброди з яйцем, сиром і огірком",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_rye", "g": 60 }, { "id": "egg", "g": 50 }, { "id": "cheese_hard", "g": 20 },
+        { "id": "cucumber", "g": 80 }, { "id": "herbs", "g": 3 }
+      ],
+      "steps": [
+        "Звари яйце круто (9 хв), остуди й наріж кружальцями.",
+        "На скибки житнього хліба поклади тонкі пластинки сиру, яйце й огірок.",
+        "Посип зеленню."
+      ]
+    },
+    {
+      "id": "buckwheat_milk",
+      "name": "Гречка з молоком",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "buckwheat", "g": 50 }, { "id": "milk_1_5", "g": 250 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари гречку в 120 мл підсоленої води до м'якості (15 хв).",
+        "Переклади в тарілку й залий гарячим або холодним молоком — як любиш."
+      ]
+    },
+    {
+      "id": "cottage_pancakes",
+      "name": "Тонкі млинці з сиром",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 2, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "flour_wheat", "g": 100 }, { "id": "milk_1_5", "g": 250 }, { "id": "egg", "g": 50 },
+        { "id": "sunflower_oil", "g": 5 }, { "id": "cottage_2", "g": 300 }, { "id": "honey", "g": 10 },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Збий яйце з молоком і дрібкою солі, поступово вмішай борошно до рідкого тіста без грудочок, додай олію.",
+        "Спечи 6 тонких млинців на сухій розігрітій сковороді, по 1 хв з кожного боку.",
+        "Сир розімни з медом.",
+        "Загорни начинку в млинці конвертами, за бажанням підрум'ян 1 хв на сковороді."
+      ]
+    },
+    {
+      "id": "omelet_green_peas",
+      "name": "Омлет із зеленим горошком і сиром",
+      "cuisine": "european",
+      "meal": ["breakfast", "dinner"],
+      "servings": 1, "time_min": 12, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 150 }, { "id": "milk_1_5", "g": 50 }, { "id": "green_peas", "g": 70 },
+        { "id": "cheese_hard", "g": 15 }, { "id": "sunflower_oil", "g": 3 }, { "id": "herbs", "g": 5 },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Збий яйця з молоком і сіллю.",
+        "На сковороді з краплею олії прогрій горошок 2 хв.",
+        "Залий яйцями, посип тертим сиром, накрий кришкою і готуй 5–6 хв на слабкому вогні.",
+        "Посип зеленню."
+      ]
+    },
+    {
+      "id": "cottage_banana_honey",
+      "name": "Сир з бананом і медом",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_5", "g": 150 }, { "id": "banana", "g": 80 }, { "id": "honey", "g": 5 }
+      ],
+      "steps": [
+        "Наріж банан кружальцями, виклади на сир і полий медом."
+      ]
+    },
+    {
+      "id": "chicken_noodle_soup",
+      "name": "Курячий суп з локшиною",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 300 }, { "id": "pasta_regular", "g": 60 }, { "id": "potato", "g": 200 },
+        { "id": "carrot", "g": 80 }, { "id": "onion", "g": 60 }, { "id": "herbs", "g": 10 },
+        { "id": "water" }, { "id": "bay_leaf" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Залий курку 1,5 л холодної води, доведи до кипіння, зніми піну й вари 25 хв.",
+        "Дістань курку, розбери на шматочки.",
+        "Поклади в бульйон картоплю кубиками, моркву й цибулю, вари 10 хв.",
+        "Додай локшину й курку, вари ще 6–7 хв, наприкінці — лавровий лист і зелень."
+      ]
+    },
+    {
+      "id": "pea_soup_chicken",
+      "name": "Гороховий суп з куркою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 70, "difficulty": "easy",
+      "ingredients": [
+        { "id": "peas_split", "g": 150 }, { "id": "chicken_thigh", "g": 250 }, { "id": "potato", "g": 200 },
+        { "id": "carrot", "g": 80 }, { "id": "onion", "g": 60 }, { "id": "sunflower_oil", "g": 5 },
+        { "id": "water" }, { "id": "bay_leaf" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Замочи горох на 2–4 години або на ніч, промий.",
+        "Залий горох і курку 1,5 л води й вари 40 хв, знімаючи піну.",
+        "Додай картоплю кубиками, вари 15 хв.",
+        "Обсмаж цибулю з морквою на олії, додай у суп, посоли, поперчи, вари ще 5 хв."
+      ]
+    },
+    {
+      "id": "kapusniak",
+      "name": "Капусняк з квашеною капустою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pork_tenderloin", "g": 250 }, { "id": "sauerkraut", "g": 300 }, { "id": "potato", "g": 250 },
+        { "id": "carrot", "g": 80 }, { "id": "onion", "g": 60 }, { "id": "millet", "g": 30 },
+        { "id": "sunflower_oil", "g": 5 }, { "id": "water" }, { "id": "bay_leaf" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Свинину наріж кубиками, залий 1,5 л води й вари 25 хв, знімаючи піну.",
+        "Додай промите пшоно й картоплю, вари 10 хв.",
+        "Обсмаж цибулю й моркву на олії, додай разом із капустою.",
+        "Вари ще 10 хв, посоли за смаком (капуста вже солона), додай лавровий лист."
+      ]
+    },
+    {
+      "id": "plov_chicken",
+      "name": "Плов з куркою",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice", "g": 200 }, { "id": "chicken_thigh", "g": 500 }, { "id": "carrot", "g": 200 },
+        { "id": "onion", "g": 100 }, { "id": "sunflower_oil", "g": 15 }, { "id": "garlic", "g": 20 },
+        { "id": "cumin" }, { "id": "salt" }, { "id": "black_pepper" },
+        { "id": "water" }
+      ],
+      "steps": [
+        "Наріж курку шматками, моркву — соломкою, цибулю — півкільцями.",
+        "У казані чи товстостінній сковороді обсмаж курку на олії 5 хв, додай цибулю й моркву, ще 5 хв.",
+        "Посоли, додай кмин, рівним шаром висип промитий рис, устроми цілі зубчики часнику.",
+        "Залий 450 мл окропу, щоб вода покрила рис на 1 см, накрий і томи на слабкому вогні 25 хв, не перемішуючи."
+      ]
+    },
+    {
+      "id": "buckwheat_chicken_liver",
+      "name": "Гречка з курячою печінкою в сметані",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "buckwheat", "g": 70 }, { "id": "chicken_liver", "g": 150 }, { "id": "onion", "g": 60 },
+        { "id": "carrot", "g": 50 }, { "id": "sour_cream_15", "g": 20 }, { "id": "sunflower_oil", "g": 5 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари гречку в підсоленій воді (1:2) 15 хв.",
+        "Обсмаж цибулю й моркву на олії 3 хв.",
+        "Додай печінку, смаж 3 хв до зміни кольору, потім додай сметану й 50 мл води.",
+        "Тушкуй 5 хв під кришкою — печінка має лишитися ніжною. Подавай з гречкою."
+      ]
+    },
+    {
+      "id": "pasta_beef_mince",
+      "name": "Макарони по-флотськи з томатом",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pasta_regular", "g": 70 }, { "id": "beef_mince", "g": 120 }, { "id": "onion", "g": 60 },
+        { "id": "tomato_paste", "g": 20 }, { "id": "sunflower_oil", "g": 3 }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари макарони у підсоленій воді до стану аль денте.",
+        "На сковороді обсмаж цибулю 2 хв, додай фарш і смаж, розбиваючи грудочки, 7 хв.",
+        "Додай томатну пасту й 50 мл води, тушкуй 3 хв.",
+        "Змішай з макаронами, поперчи."
+      ]
+    },
+    {
+      "id": "baked_chicken_thighs_potato",
+      "name": "Курячі стегна з картоплею в духовці",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 600 }, { "id": "potato", "g": 800 }, { "id": "onion", "g": 100 },
+        { "id": "sunflower_oil", "g": 15 }, { "id": "garlic", "g": 10 }, { "id": "paprika" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Розігрій духовку до 200 °C.",
+        "Картоплю наріж часточками, цибулю — кільцями, змішай з олією, сіллю й паприкою.",
+        "Стегна натри сіллю, паприкою й часником, виклади на картоплю.",
+        "Запікай 40–45 хв до рум'яної скоринки."
+      ]
+    },
+    {
+      "id": "lazy_golubtsi",
+      "name": "Ліниві голубці в томатно-сметанному соусі",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 60, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_mince", "g": 400 }, { "id": "cabbage", "g": 400 }, { "id": "rice", "g": 80 },
+        { "id": "onion", "g": 80 }, { "id": "carrot", "g": 80 }, { "id": "tomato_paste", "g": 40 },
+        { "id": "sour_cream_15", "g": 60 }, { "id": "salt" }, { "id": "black_pepper" },
+        { "id": "water" }
+      ],
+      "steps": [
+        "Звари рис до напівготовності (7 хв).",
+        "Капусту дрібно пошаткуй, цибулю наріж, змішай з фаршем, рисом, сіллю й перцем.",
+        "Сформуй котлети й виклади у форму або сотейник, зверху — терту моркву.",
+        "Змішай томатну пасту, сметану й 300 мл води, залий голубці й гаси під кришкою 35–40 хв."
+      ]
+    },
+    {
+      "id": "hake_fish_cakes_mash",
+      "name": "Рибні котлети з хека з картопляним пюре",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "hake", "g": 500 }, { "id": "onion", "g": 80 }, { "id": "egg", "g": 50 },
+        { "id": "oats", "g": 30 }, { "id": "potato", "g": 600 }, { "id": "milk_1_5", "g": 100 },
+        { "id": "butter", "g": 10 }, { "id": "herbs", "g": 10 }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Філе хека й цибулю перекрути на фарш або подрібни блендером.",
+        "Додай яйце, пластівці, сіль і перець, сформуй 8 котлет.",
+        "Запікай на пергаменті при 190 °C 20–25 хв.",
+        "Картоплю звари, розімни з гарячим молоком і маслом. Подавай із зеленню."
+      ]
+    },
+    {
+      "id": "green_borscht",
+      "name": "Зелений борщ зі шпинатом, куркою і яйцем",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 300 }, { "id": "potato", "g": 300 }, { "id": "spinach", "g": 200 },
+        { "id": "egg", "g": 200 }, { "id": "carrot", "g": 80 }, { "id": "onion", "g": 60 },
+        { "id": "sour_cream_15", "g": 60 }, { "id": "herbs", "g": 20 }, { "id": "water" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Звари курку в 1,5 л води 20 хв, дістань і наріж.",
+        "Додай у бульйон картоплю, моркву й цибулю, вари 10 хв.",
+        "Яйця звари круто, наріж.",
+        "Поклади нарізаний шпинат і курку, вари 3 хв. Подавай з яйцем, зеленню й ложкою сметани."
+      ]
+    },
+    {
+      "id": "pollock_carrot_onion",
+      "name": "Минтай, тушкований з морквою і цибулею",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pollock", "g": 600 }, { "id": "carrot", "g": 300 }, { "id": "onion", "g": 150 },
+        { "id": "tomato_paste", "g": 30 }, { "id": "sunflower_oil", "g": 15 }, { "id": "sour_cream_15", "g": 60 },
+        { "id": "bay_leaf" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж цибулю й терту моркву на олії 5 хв.",
+        "Додай томатну пасту, сметану й 150 мл води, перемішай.",
+        "Виклади шматки минтаю, посоли, поперчи, накрий соусом.",
+        "Тушкуй під кришкою 15–20 хв на слабкому вогні."
+      ]
+    },
+    {
+      "id": "stewed_beans_veg",
+      "name": "Квасоля, тушкована з овочами",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 3, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kidney_beans_cooked", "g": 400 }, { "id": "tomato_canned", "g": 400 }, { "id": "onion", "g": 80 },
+        { "id": "carrot", "g": 80 }, { "id": "bell_pepper", "g": 150 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "garlic", "g": 10 }, { "id": "paprika" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж цибулю, моркву й перець на олії 5 хв.",
+        "Додай часник і паприку, через хвилину — томати.",
+        "Поклади квасолю, посоли й тушкуй 15 хв, поки соус не загусне."
+      ]
+    },
+    {
+      "id": "vinegret_beans",
+      "name": "Вінегрет з квасолею",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beetroot_cooked", "g": 300 }, { "id": "potato", "g": 200 }, { "id": "carrot", "g": 150 },
+        { "id": "pickles", "g": 150 }, { "id": "sauerkraut", "g": 150 }, { "id": "kidney_beans_cooked", "g": 200 },
+        { "id": "sunflower_oil", "g": 20 }, { "id": "onion", "g": 40 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари картоплю й моркву в мундирах (20 хв), остуди й почисть.",
+        "Наріж кубиками буряк, картоплю, моркву, огірки й цибулю.",
+        "Додай квашену капусту й квасолю, заправ олією, посоли за смаком."
+      ]
+    },
+    {
+      "id": "deruny_baked",
+      "name": "Деруни в духовці зі сметаною",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 3, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "potato", "g": 600 }, { "id": "egg", "g": 50 }, { "id": "flour_wheat", "g": 30 },
+        { "id": "onion", "g": 60 }, { "id": "sunflower_oil", "g": 10 }, { "id": "sour_cream_15", "g": 60 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Натри картоплю й цибулю на дрібній тертці, відіжми зайвий сік.",
+        "Додай яйце, борошно, сіль і перець.",
+        "Деко застели пергаментом, змасти олією, виклади деруни ложкою.",
+        "Печи при 210 °C 15 хв, переверни й ще 10 хв. Подавай зі сметаною."
+      ]
+    },
+    {
+      "id": "pearl_barley_mushrooms",
+      "name": "Перловка з печерицями",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 60, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pearl_barley", "g": 60 }, { "id": "mushrooms", "g": 200 }, { "id": "onion", "g": 60 },
+        { "id": "carrot", "g": 50 }, { "id": "sunflower_oil", "g": 7 }, { "id": "herbs", "g": 5 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Замочи перловку на ніч або хоча б на 2 години, потім звари в підсоленій воді 40 хв.",
+        "Обсмаж цибулю, моркву й нарізані печериці 8 хв.",
+        "Змішай з крупою, прогрій 2 хв, посип зеленню."
+      ]
+    },
+    {
+      "id": "chicken_cutlets_buckwheat",
+      "name": "Курячі котлети з духовки з гречкою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_mince", "g": 500 }, { "id": "onion", "g": 80 }, { "id": "egg", "g": 50 },
+        { "id": "oats", "g": 30 }, { "id": "buckwheat", "g": 250 }, { "id": "herbs", "g": 10 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Змішай фарш, дрібно нарізану цибулю, яйце, пластівці, сіль і перець, дай постояти 10 хв.",
+        "Сформуй 8 котлет і запікай на пергаменті при 200 °C 25 хв.",
+        "Тим часом звари гречку в підсоленій воді (1:2).",
+        "Подавай із зеленню."
+      ]
+    },
+    {
+      "id": "potato_mince_casserole",
+      "name": "Картопляна запіканка з фаршем і сиром",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 60, "difficulty": "easy",
+      "ingredients": [
+        { "id": "potato", "g": 800 }, { "id": "beef_mince", "g": 400 }, { "id": "onion", "g": 80 },
+        { "id": "milk_1_5", "g": 100 }, { "id": "egg", "g": 50 }, { "id": "cheese_hard", "g": 40 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари картоплю й розімни з гарячим молоком і яйцем.",
+        "Обсмаж фарш з цибулею 8 хв, посоли й поперчи.",
+        "У форму виклади половину пюре, фарш, решту пюре.",
+        "Посип тертим сиром і запікай 20 хв при 200 °C."
+      ]
+    },
+    {
+      "id": "chicken_liver_slaw",
+      "name": "Куряча печінка з цибулею і капустяним салатом",
+      "cuisine": "ukrainian",
+      "meal": ["dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_liver", "g": 200 }, { "id": "onion", "g": 80 }, { "id": "sour_cream_15", "g": 30 },
+        { "id": "cabbage", "g": 150 }, { "id": "carrot", "g": 50 }, { "id": "sunflower_oil", "g": 8 },
+        { "id": "lemon_juice", "g": 5 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж цибулю на половині олії 4 хв до м'якості.",
+        "Додай печінку, смаж по 2 хв з кожного боку, влий сметану й прогрій 2 хв.",
+        "Капусту тонко пошаткуй, перетри із сіллю, додай терту моркву, решту олії й лимонний сік."
+      ]
+    },
+    {
+      "id": "hake_baked_potato",
+      "name": "Хек, запечений з картоплею",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "hake", "g": 200 }, { "id": "potato", "g": 200 }, { "id": "onion", "g": 50 },
+        { "id": "sour_cream_15", "g": 20 }, { "id": "herbs", "g": 5 }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Картоплю наріж тонкими кружальцями, цибулю — кільцями, посоли й виклади у форму.",
+        "Зверху поклади рибу, змасти сметаною, поперчи.",
+        "Накрий фольгою й запікай при 200 °C 25 хв, потім ще 10 хв без фольги.",
+        "Посип зеленню."
+      ]
+    },
+    {
+      "id": "stewed_cabbage_chicken",
+      "name": "Тушкована капуста з курячим стегном",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "lunch"],
+      "servings": 3, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cabbage", "g": 600 }, { "id": "chicken_thigh", "g": 400 }, { "id": "carrot", "g": 100 },
+        { "id": "onion", "g": 80 }, { "id": "tomato_paste", "g": 30 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "bay_leaf" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж курку шматочками на олії 5 хв.",
+        "Додай цибулю й моркву, ще 3 хв.",
+        "Поклади пошатковану капусту, томатну пасту, 100 мл води, сіль і лавровий лист.",
+        "Тушкуй під кришкою 25 хв, помішуючи."
+      ]
+    },
+    {
+      "id": "zucchini_fritters",
+      "name": "Кабачкові оладки з часниковим йогуртом",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "breakfast"],
+      "servings": 2, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "zucchini", "g": 400 }, { "id": "egg", "g": 100 }, { "id": "flour_wheat", "g": 50 },
+        { "id": "cheese_hard", "g": 30 }, { "id": "sunflower_oil", "g": 10 }, { "id": "greek_yogurt", "g": 100 },
+        { "id": "garlic", "g": 5 }, { "id": "herbs", "g": 5 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Натри кабачки, посоли й залиш на 10 хв, потім добре відіжми.",
+        "Додай яйця, борошно й тертий сир.",
+        "Смаж оладки на мінімумі олії по 3 хв з кожного боку.",
+        "Змішай йогурт з часником і зеленню — це соус."
+      ]
+    },
+    {
+      "id": "herring_potato_onion",
+      "name": "Оселедець з картоплею і цибулею",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "herring_salted", "g": 80 }, { "id": "potato", "g": 200 }, { "id": "onion", "g": 40 },
+        { "id": "herbs", "g": 5 }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари картоплю в мундирі 20 хв, почисть.",
+        "Оселедець наріж шматочками, цибулю — тонкими кільцями.",
+        "Подавай картоплю з оселедцем, цибулею й зеленню — олія не потрібна, риба й так жирна."
+      ]
+    },
+    {
+      "id": "turkey_goulash_buckwheat",
+      "name": "Гуляш з індички з гречкою",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "lunch"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "turkey_breast", "g": 500 }, { "id": "onion", "g": 100 }, { "id": "bell_pepper", "g": 200 },
+        { "id": "tomato_paste", "g": 40 }, { "id": "flour_wheat", "g": 15 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "buckwheat", "g": 200 }, { "id": "paprika" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Індичку наріж кубиками, обсмаж на олії 5 хв.",
+        "Додай цибулю й перець, ще 4 хв, потім — борошно й паприку.",
+        "Влий 300 мл води з томатною пастою, тушкуй під кришкою 20 хв.",
+        "Звари гречку (1:2) і подавай разом."
+      ]
+    },
+    {
+      "id": "chicken_cabbage_salad",
+      "name": "Салат з куркою, капустою й огірком",
+      "cuisine": "ukrainian",
+      "meal": ["dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 150 }, { "id": "cabbage", "g": 150 }, { "id": "cucumber", "g": 100 },
+        { "id": "carrot", "g": 50 }, { "id": "greek_yogurt", "g": 50 }, { "id": "herbs", "g": 5 },
+        { "id": "lemon_juice", "g": 5 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари або запечи філе (20 хв), остуди й наріж.",
+        "Капусту тонко пошаткуй і перетри із сіллю, додай огірок і терту моркву.",
+        "Заправ йогуртом із лимонним соком, додай курку й зелень."
+      ]
+    },
+    {
+      "id": "kefir_banana",
+      "name": "Кефір з бананом",
+      "cuisine": "ukrainian",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kefir_1", "g": 250 }, { "id": "banana", "g": 100 }, { "id": "cinnamon" }
+      ],
+      "steps": [
+        "Збий кефір з бананом блендером або просто розімни банан і змішай. Додай корицю."
+      ]
+    },
+    {
+      "id": "cottage_raisins",
+      "name": "Сир з родзинками",
+      "cuisine": "ukrainian",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_2", "g": 150 }, { "id": "raisins", "g": 15 }
+      ],
+      "steps": [
+        "Залий родзинки окропом на 5 хв, злий воду й змішай із сиром."
+      ]
+    },
+    {
+      "id": "rye_cheese_tomato",
+      "name": "Житній хліб із сиром і помідором",
+      "cuisine": "ukrainian",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_rye", "g": 30 }, { "id": "cheese_hard", "g": 20 }, { "id": "tomato", "g": 80 },
+        { "id": "herbs", "g": 3 }
+      ],
+      "steps": [
+        "Поклади на хліб пластинки сиру й кружальця помідора, посип зеленню."
+      ]
+    },
+    {
+      "id": "orange_walnuts",
+      "name": "Апельсин і кілька волоських горіхів",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 2, "difficulty": "easy",
+      "ingredients": [
+        { "id": "orange", "g": 160 }, { "id": "walnuts", "g": 10 }
+      ],
+      "steps": [
+        "Почисть апельсин і з'їж разом з горіхами — так перекус буде ситнішим."
+      ]
+    },
+    {
+      "id": "varenyky_potato",
+      "name": "Вареники з картоплею і цибулькою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 3, "time_min": 60, "difficulty": "easy",
+      "ingredients": [
+        { "id": "flour_wheat", "g": 220 }, { "id": "water" }, { "id": "potato", "g": 500 },
+        { "id": "onion", "g": 120 }, { "id": "sunflower_oil", "g": 15 }, { "id": "sour_cream_15", "g": 60 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари картоплю, розімни в пюре, посоли й поперчи.",
+        "Цибулю обсмаж на олії до золотистого кольору, половину вмішай у пюре.",
+        "Замісі тісто з борошна, 110 мл теплої води й дрібки солі, дай відпочити 15 хв.",
+        "Розкачай тонко, виріж кружечки склянкою, поклади начинку й защипни краї.",
+        "Вари в підсоленій воді 3–4 хв після спливання. Подавай з рештою цибулі та сметаною."
+      ]
+    },
+    {
+      "id": "varenyky_cottage",
+      "name": "Вареники з сиром",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast", "lunch"],
+      "servings": 3, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "flour_wheat", "g": 200 }, { "id": "egg", "g": 50 }, { "id": "water" },
+        { "id": "cottage_5", "g": 400 }, { "id": "sugar", "g": 15 }, { "id": "sour_cream_15", "g": 60 },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Замісі тісто з борошна, яйця, 80 мл води й дрібки солі, дай відпочити 15 хв.",
+        "Сир розімни з цукром.",
+        "Розкачай тісто, виріж кружечки, наповни сиром і защипни.",
+        "Вари 3 хв після спливання, подавай зі сметаною."
+      ]
+    },
+    {
+      "id": "holubtsi_classic",
+      "name": "Голубці з м'ясом і рисом",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 90, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cabbage", "g": 800 }, { "id": "mince_mixed", "g": 400 }, { "id": "rice", "g": 100 },
+        { "id": "onion", "g": 80 }, { "id": "carrot", "g": 80 }, { "id": "tomato_paste", "g": 40 },
+        { "id": "sour_cream_15", "g": 60 }, { "id": "water" }, { "id": "salt" },
+        { "id": "black_pepper" }, { "id": "bay_leaf" }
+      ],
+      "steps": [
+        "Качан капусти проварюй 5–7 хв, знімаючи м'які листки.",
+        "Рис звари до напівготовності, змішай з фаршем, половиною цибулі, сіллю й перцем.",
+        "Загорни начинку в листки, виклади в каструлю.",
+        "Обсмаж решту цибулі з морквою, додай томатну пасту, сметану й 400 мл води.",
+        "Залий голубці й тушкуй під кришкою 45 хв."
+      ]
+    },
+    {
+      "id": "banosh_brynza",
+      "name": "Банош з бринзою",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast", "lunch"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "corn_grits", "g": 70 }, { "id": "sour_cream_15", "g": 60 }, { "id": "water" },
+        { "id": "feta", "g": 40 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Розведи сметану 200 мл води, доведи до кипіння й посоли.",
+        "Тонкою цівкою всип крупу, помішуючи дерев'яною ложкою.",
+        "Вари на слабкому вогні 15 хв, поки каша не почне відставати від стінок.",
+        "Подавай з розкришеною бринзою."
+      ]
+    },
+    {
+      "id": "syrnyky_pan",
+      "name": "Сирники на сковороді зі сметаною",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 2, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cottage_5", "g": 300 }, { "id": "egg", "g": 50 }, { "id": "flour_wheat", "g": 45 },
+        { "id": "sugar", "g": 15 }, { "id": "sunflower_oil", "g": 10 }, { "id": "sour_cream_15", "g": 40 },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Розімни сир з яйцем, цукром і дрібкою солі, вмішай 30 г борошна.",
+        "Сформуй 6 сирників і обваляй у решті борошна.",
+        "Смаж на олії на середньому вогні по 3 хв з кожного боку.",
+        "Подавай зі сметаною."
+      ]
+    },
+    {
+      "id": "oladky_kefir_apple",
+      "name": "Оладки на кефірі з яблуком",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 3, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kefir_1", "g": 250 }, { "id": "flour_wheat", "g": 160 }, { "id": "egg", "g": 50 },
+        { "id": "apple", "g": 150 }, { "id": "sugar", "g": 15 }, { "id": "sunflower_oil", "g": 12 },
+        { "id": "baking_powder" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Змішай кефір, яйце, цукор і дрібку солі.",
+        "Вмішай борошно з розпушувачем, додай натерте яблуко.",
+        "Смаж ложкою на розігрітій сковороді з мінімумом олії по 2 хв з кожного боку."
+      ]
+    },
+    {
+      "id": "semolina_berries",
+      "name": "Манна каша з ягодами",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "semolina", "g": 50 }, { "id": "milk_1_5", "g": 250 }, { "id": "blueberry", "g": 80 },
+        { "id": "sugar", "g": 8 }, { "id": "butter", "g": 5 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Доведи молоко до кипіння з дрібкою солі й цукром.",
+        "Тонкою цівкою всип манку, безперервно помішуючи.",
+        "Вари 3 хв, додай масло, зверху — ягоди."
+      ]
+    },
+    {
+      "id": "rice_milk_raisins",
+      "name": "Рисова каша на молоці з родзинками",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice", "g": 55 }, { "id": "milk_1_5", "g": 250 }, { "id": "raisins", "g": 20 },
+        { "id": "butter", "g": 5 }, { "id": "water" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари рис у 120 мл води 10 хв.",
+        "Влий молоко, додай родзинки й дрібку солі, вари на слабкому вогні 15 хв, помішуючи.",
+        "Заправ маслом."
+      ]
+    },
+    {
+      "id": "chicken_kyiv_baked",
+      "name": "Котлети по-київськи з духовки",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 600 }, { "id": "butter", "g": 40 }, { "id": "herbs", "g": 10 },
+        { "id": "egg", "g": 50 }, { "id": "flour_wheat", "g": 30 }, { "id": "bread_wholegrain", "g": 70 },
+        { "id": "sunflower_oil", "g": 10 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Змішай масло з дрібно порізаною зеленню, сформуй 4 брусочки й заморозь 15 хв.",
+        "Філе розріж навпіл уздовж і відбий, посоли й поперчи.",
+        "Загорни масло в м'ясо, обваляй у борошні, яйці й подрібненому сухому хлібі.",
+        "Збризни олією й запікай при 200 °C 25 хв."
+      ]
+    },
+    {
+      "id": "potato_zrazy_mushrooms",
+      "name": "Картопляні зрази з грибами",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "potato", "g": 800 }, { "id": "flour_wheat", "g": 60 }, { "id": "egg", "g": 50 },
+        { "id": "mushrooms", "g": 300 }, { "id": "onion", "g": 80 }, { "id": "sunflower_oil", "g": 15 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари картоплю, розімни, остуди й вмішай яйце та 40 г борошна.",
+        "Обсмаж цибулю з грибами 8 хв, посоли.",
+        "Сформуй коржики з пюре, поклади начинку й заліпи.",
+        "Обваляй у борошні й запікай на пергаменті при 200 °C 20 хв або смаж на мінімумі олії."
+      ]
+    },
+    {
+      "id": "buckwheat_pork_merchant",
+      "name": "Гречка по-купецьки зі свининою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "buckwheat", "g": 250 }, { "id": "pork_tenderloin", "g": 400 }, { "id": "onion", "g": 100 },
+        { "id": "carrot", "g": 100 }, { "id": "tomato_paste", "g": 30 }, { "id": "sunflower_oil", "g": 15 },
+        { "id": "water" }, { "id": "salt" }, { "id": "black_pepper" },
+        { "id": "bay_leaf" }
+      ],
+      "steps": [
+        "Свинину наріж кубиками й обсмаж на олії 5 хв.",
+        "Додай цибулю й моркву, ще 4 хв, потім томатну пасту.",
+        "Всип промиту гречку, залий 550 мл окропу, посоли.",
+        "Томи під кришкою на слабкому вогні 20 хв."
+      ]
+    },
+    {
+      "id": "yushka_pollock",
+      "name": "Юшка з минтаю з пшоном",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pollock", "g": 400 }, { "id": "potato", "g": 400 }, { "id": "carrot", "g": 80 },
+        { "id": "onion", "g": 60 }, { "id": "millet", "g": 40 }, { "id": "herbs", "g": 15 },
+        { "id": "water" }, { "id": "bay_leaf" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Доведи до кипіння 1,5 л води, поклади картоплю кубиками, моркву й цілу цибулину.",
+        "Через 10 хв додай промите пшоно.",
+        "Ще через 10 хв поклади шматки риби, вари 7 хв.",
+        "Додай лавровий лист і зелень, дай настоятися 5 хв."
+      ]
+    },
+    {
+      "id": "beet_garlic_walnut",
+      "name": "Салат з буряка з часником і горіхами",
+      "cuisine": "ukrainian",
+      "meal": ["snack", "dinner"],
+      "servings": 3, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beetroot_cooked", "g": 300 }, { "id": "walnuts", "g": 30 }, { "id": "garlic", "g": 5 },
+        { "id": "sour_cream_15", "g": 45 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Натри буряк на великій тертці.",
+        "Додай подрібнені горіхи, часник і сметану, посоли."
+      ]
+    },
+    {
+      "id": "olivier_chicken",
+      "name": "Олів'є з куркою і йогуртом",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 300 }, { "id": "potato", "g": 300 }, { "id": "carrot", "g": 100 },
+        { "id": "egg", "g": 150 }, { "id": "pickles", "g": 150 }, { "id": "green_peas", "g": 150 },
+        { "id": "greek_yogurt", "g": 150 }, { "id": "mustard", "g": 10 }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари курку, картоплю, моркву й яйця, остуди.",
+        "Наріж усе дрібними кубиками разом з огірками.",
+        "Додай горошок, заправ йогуртом з гірчицею, посоли й поперчи."
+      ]
+    },
+    {
+      "id": "kulish_millet_pork",
+      "name": "Куліш з пшоном і свининою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "millet", "g": 150 }, { "id": "pork_tenderloin", "g": 300 }, { "id": "potato", "g": 300 },
+        { "id": "onion", "g": 80 }, { "id": "carrot", "g": 80 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "herbs", "g": 10 }, { "id": "water" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Свинину наріж кубиками й обсмаж з цибулею та морквою 6 хв.",
+        "Залий 1,3 л води, додай промите пшоно й вари 15 хв.",
+        "Поклади картоплю, вари ще 15 хв до густоти.",
+        "Посоли, поперчи, посип зеленню."
+      ]
+    },
+    {
+      "id": "mlyntsi_meat",
+      "name": "Млинці з м'ясом",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "breakfast"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "flour_wheat", "g": 160 }, { "id": "milk_1_5", "g": 400 }, { "id": "egg", "g": 100 },
+        { "id": "sunflower_oil", "g": 10 }, { "id": "beef_mince", "g": 400 }, { "id": "onion", "g": 80 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Збий яйця з молоком і сіллю, вмішай борошно й олію, спечи 12 тонких млинців.",
+        "Обсмаж фарш з цибулею 10 хв, посоли й поперчи.",
+        "Загорни начинку в млинці конвертами.",
+        "Підрум'ян на сухій сковороді по хвилині з кожного боку."
+      ]
+    },
+    {
+      "id": "halushky_chicken",
+      "name": "Галушки з куркою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "flour_wheat", "g": 200 }, { "id": "egg", "g": 50 }, { "id": "water" },
+        { "id": "chicken_thigh", "g": 400 }, { "id": "onion", "g": 80 }, { "id": "carrot", "g": 80 },
+        { "id": "herbs", "g": 10 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари курку в 1,5 л води 25 хв, дістань і наріж.",
+        "Замісі круте тісто з борошна, яйця, 70 мл води й солі, розкачай і наріж квадратиками.",
+        "Поклади в бульйон цибулю й моркву, потім галушки — вари 8 хв.",
+        "Поверни курку, посип зеленню."
+      ]
+    },
+    {
+      "id": "stewed_potato_pork",
+      "name": "Тушкована картопля зі свининою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "potato", "g": 800 }, { "id": "pork_tenderloin", "g": 400 }, { "id": "onion", "g": 100 },
+        { "id": "carrot", "g": 100 }, { "id": "sunflower_oil", "g": 15 }, { "id": "water" },
+        { "id": "bay_leaf" }, { "id": "paprika" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж свинину кубиками на олії 5 хв.",
+        "Додай цибулю й моркву, ще 4 хв.",
+        "Поклади картоплю, залий водою наполовину, додай лавровий лист і паприку.",
+        "Тушкуй під кришкою 30 хв, посоли."
+      ]
+    },
+    {
+      "id": "home_cutlets_mash",
+      "name": "Домашні котлети з картопляним пюре",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "mince_mixed", "g": 450 }, { "id": "onion", "g": 80 }, { "id": "egg", "g": 50 },
+        { "id": "bread_wholegrain", "g": 50 }, { "id": "milk_1_5", "g": 150 }, { "id": "potato", "g": 800 },
+        { "id": "butter", "g": 10 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Хліб розмочи в 50 мл молока, змішай з фаршем, натертою цибулею, яйцем, сіллю й перцем.",
+        "Сформуй 8 котлет і запікай при 200 °C 25 хв.",
+        "Звари картоплю й розімни з рештою гарячого молока та маслом."
+      ]
+    },
+    {
+      "id": "rassolnyk_barley",
+      "name": "Розсольник з перловкою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 60, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 300 }, { "id": "pearl_barley", "g": 80 }, { "id": "potato", "g": 300 },
+        { "id": "pickles", "g": 150 }, { "id": "carrot", "g": 80 }, { "id": "onion", "g": 60 },
+        { "id": "sunflower_oil", "g": 10 }, { "id": "water" }, { "id": "bay_leaf" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Перловку замочи на 2 години (або на ніч).",
+        "Звари курку з перловкою в 1,5 л води 35 хв.",
+        "Додай картоплю, вари 10 хв.",
+        "Обсмаж цибулю, моркву й натерті огірки 5 хв, поклади в суп, вари ще 7 хв."
+      ]
+    },
+    {
+      "id": "liver_fritters_buckwheat",
+      "name": "Печінкові оладки з гречкою",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_liver", "g": 400 }, { "id": "onion", "g": 80 }, { "id": "egg", "g": 50 },
+        { "id": "flour_wheat", "g": 40 }, { "id": "sunflower_oil", "g": 12 }, { "id": "buckwheat", "g": 200 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Печінку й цибулю подрібни блендером, додай яйце, борошно, сіль і перець.",
+        "Смаж оладки ложкою на мінімумі олії по 2–3 хв з кожного боку.",
+        "Звари гречку (1:2) і подавай разом."
+      ]
+    },
+    {
+      "id": "mackerel_potato",
+      "name": "Скумбрія, запечена з картоплею",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 3, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "mackerel", "g": 400 }, { "id": "potato", "g": 600 }, { "id": "onion", "g": 80 },
+        { "id": "lemon_juice", "g": 15 }, { "id": "herbs", "g": 10 }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Картоплю наріж часточками, цибулю — кільцями, посоли й виклади у форму.",
+        "Зверху поклади філе скумбрії, збризни лимонним соком.",
+        "Запікай при 200 °C 30–35 хв, посип зеленню."
+      ]
+    },
+    {
+      "id": "grechanyky",
+      "name": "Гречаники в томатному соусі",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_mince", "g": 350 }, { "id": "buckwheat", "g": 100 }, { "id": "onion", "g": 80 },
+        { "id": "egg", "g": 50 }, { "id": "tomato_paste", "g": 30 }, { "id": "sour_cream_15", "g": 40 },
+        { "id": "water" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари гречку й остуди.",
+        "Змішай з фаршем, половиною цибулі, яйцем, сіллю й перцем, сформуй котлетки.",
+        "Виклади у форму, залий соусом з пасти, сметани, решти цибулі й 200 мл води.",
+        "Запікай при 190 °C 30 хв."
+      ]
+    },
+    {
+      "id": "lenten_borscht_beans",
+      "name": "Пісний борщ з квасолею",
+      "cuisine": "ukrainian",
+      "meal": ["lunch"],
+      "servings": 5, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beetroot", "g": 300 }, { "id": "cabbage", "g": 300 }, { "id": "potato", "g": 300 },
+        { "id": "carrot", "g": 80 }, { "id": "onion", "g": 80 }, { "id": "kidney_beans_cooked", "g": 300 },
+        { "id": "tomato_paste", "g": 40 }, { "id": "sunflower_oil", "g": 15 }, { "id": "garlic", "g": 10 },
+        { "id": "water" }, { "id": "bay_leaf" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Доведи до кипіння 1,8 л води, поклади картоплю.",
+        "Обсмаж цибулю, моркву й буряк соломкою, додай томатну пасту й тушкуй 10 хв.",
+        "Додай у каструлю капусту, через 5 хв — засмажку й квасолю.",
+        "Вари 10 хв, наприкінці — часник і лавровий лист."
+      ]
+    },
+    {
+      "id": "stuffed_eggs",
+      "name": "Фаршировані яйця з йогуртом і зеленню",
+      "cuisine": "ukrainian",
+      "meal": ["snack"],
+      "servings": 2, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 200 }, { "id": "greek_yogurt", "g": 40 }, { "id": "mustard", "g": 5 },
+        { "id": "herbs", "g": 5 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари яйця круто, остуди, розріж навпіл.",
+        "Жовтки розімни з йогуртом, гірчицею й зеленню.",
+        "Наповни білки начинкою."
+      ]
+    },
+    {
+      "id": "corn_porridge_pumpkin",
+      "name": "Кукурудзяна каша з гарбузом",
+      "cuisine": "ukrainian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "corn_grits", "g": 55 }, { "id": "pumpkin", "g": 150 }, { "id": "milk_1_5", "g": 150 },
+        { "id": "water" }, { "id": "honey", "g": 10 }, { "id": "butter", "g": 5 },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Звари гарбуз кубиками в 200 мл води 10 хв.",
+        "Всип крупу, вари 10 хв, помішуючи.",
+        "Влий молоко, вари ще 5 хв, заправ маслом і медом."
+      ]
+    },
+    {
+      "id": "potatoes_baked_cheese",
+      "name": "Печена картопля з сиром і зеленню",
+      "cuisine": "ukrainian",
+      "meal": ["dinner", "lunch"],
+      "servings": 1, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "potato", "g": 300 }, { "id": "cheese_hard", "g": 30 }, { "id": "sour_cream_15", "g": 30 },
+        { "id": "herbs", "g": 10 }, { "id": "garlic", "g": 3 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Запечи картоплю в мундирі при 200 °C 35–40 хв.",
+        "Розріж хрестом, посип тертим сиром і запікай ще 5 хв.",
+        "Подавай зі сметаною, часником і зеленню."
+      ]
+    },
+    {
+      "id": "fish_cakes_pollock_rice",
+      "name": "Котлети з минтаю з рисом і салатом",
+      "cuisine": "ukrainian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pollock", "g": 500 }, { "id": "onion", "g": 80 }, { "id": "egg", "g": 50 },
+        { "id": "semolina", "g": 30 }, { "id": "rice", "g": 200 }, { "id": "cucumber", "g": 300 },
+        { "id": "tomato", "g": 300 }, { "id": "sunflower_oil", "g": 10 }, { "id": "herbs", "g": 10 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Рибу з цибулею подрібни, додай яйце, манку, сіль і перець, дай постояти 10 хв.",
+        "Сформуй 8 котлет, запікай на пергаменті при 200 °C 20 хв.",
+        "Звари рис.",
+        "Наріж овочі на салат, заправ олією й зеленню."
+      ]
+    },
+    {
+      "id": "chicken_cream_mushrooms_rice",
+      "name": "Курка у вершковому соусі з грибами і рисом",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 500 }, { "id": "cream_10", "g": 200 }, { "id": "mushrooms", "g": 300 },
+        { "id": "onion", "g": 80 }, { "id": "rice", "g": 250 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж курку шматочками 5 хв, додай цибулю й гриби — ще 7 хв.",
+        "Влий вершки, посоли, поперчи й тушкуй 5 хв до загущення.",
+        "Подавай з рисом."
+      ]
+    },
+    {
+      "id": "broccoli_cheese_soup",
+      "name": "Сирний суп-пюре з броколі",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "broccoli", "g": 400 }, { "id": "potato", "g": 300 }, { "id": "onion", "g": 80 },
+        { "id": "cheese_hard", "g": 60 }, { "id": "milk_1_5", "g": 300 }, { "id": "water" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари картоплю й цибулю в 600 мл води 10 хв, додай броколі — ще 7 хв.",
+        "Влий молоко, подрібни блендером.",
+        "Вмішай тертий сир, прогрій, не доводячи до кипіння."
+      ]
+    },
+    {
+      "id": "pumpkin_cream_soup",
+      "name": "Гарбузовий крем-суп з насінням",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pumpkin", "g": 700 }, { "id": "potato", "g": 200 }, { "id": "onion", "g": 80 },
+        { "id": "cream_10", "g": 120 }, { "id": "sunflower_seeds", "g": 30 }, { "id": "water" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари гарбуз, картоплю й цибулю в 700 мл води 20 хв.",
+        "Подрібни блендером, влий вершки, посоли.",
+        "Подавай з підсмаженим насінням."
+      ]
+    },
+    {
+      "id": "roast_beef_vegetables",
+      "name": "Запечена яловичина з картоплею і морквою",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 80, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_lean", "g": 500 }, { "id": "potato", "g": 600 }, { "id": "carrot", "g": 200 },
+        { "id": "onion", "g": 100 }, { "id": "olive_oil", "g": 15 }, { "id": "garlic", "g": 10 },
+        { "id": "italian_herbs" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Натри яловичину сіллю, перцем, часником і травами, обсмаж з усіх боків 5 хв.",
+        "Овочі наріж великими шматками, змішай з олією й сіллю.",
+        "Запікай усе разом при 180 °C 60 хв, дай м'ясу відпочити 10 хв і наріж."
+      ]
+    },
+    {
+      "id": "french_toast_berries",
+      "name": "Французькі тости з ягодами",
+      "cuisine": "european",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 90 }, { "id": "egg", "g": 50 }, { "id": "milk_1_5", "g": 60 },
+        { "id": "butter", "g": 5 }, { "id": "strawberry", "g": 100 }, { "id": "honey", "g": 10 },
+        { "id": "cinnamon" }
+      ],
+      "steps": [
+        "Збий яйце з молоком і корицею.",
+        "Вмочи скибки хліба й обсмаж на маслі по 2 хв з кожного боку.",
+        "Подавай з ягодами й медом."
+      ]
+    },
+    {
+      "id": "granola_yogurt",
+      "name": "Домашня гранола з йогуртом і яблуком",
+      "cuisine": "european",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oats", "g": 50 }, { "id": "almonds", "g": 15 }, { "id": "honey", "g": 10 },
+        { "id": "greek_yogurt", "g": 200 }, { "id": "apple", "g": 100 }, { "id": "cinnamon" }
+      ],
+      "steps": [
+        "Змішай пластівці, подрібнений мигдаль, мед і корицю.",
+        "Запікай на пергаменті при 170 °C 12 хв, помішавши раз.",
+        "Подавай з йогуртом і нарізаним яблуком."
+      ]
+    },
+    {
+      "id": "caesar_chicken",
+      "name": "Цезар з куркою і йогуртовою заправкою",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 150 }, { "id": "lettuce", "g": 100 }, { "id": "parmesan", "g": 15 },
+        { "id": "bread_wholegrain", "g": 30 }, { "id": "egg", "g": 50 }, { "id": "greek_yogurt", "g": 40 },
+        { "id": "mustard", "g": 5 }, { "id": "lemon_juice", "g": 10 }, { "id": "garlic", "g": 2 },
+        { "id": "olive_oil", "g": 5 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж або запечи філе 15 хв, наріж.",
+        "Хліб наріж кубиками й підсуш на сухій сковороді.",
+        "Змішай йогурт, гірчицю, лимонний сік і часник — заправка.",
+        "Виклади салат, курку, сухарики, половинки яйця, посип пармезаном і полий заправкою."
+      ]
+    },
+    {
+      "id": "cod_mash_peas",
+      "name": "Тріска з картопляним пюре і горошком",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "cod", "g": 200 }, { "id": "potato", "g": 250 }, { "id": "milk_1_5", "g": 50 },
+        { "id": "butter", "g": 5 }, { "id": "green_peas", "g": 100 }, { "id": "lemon_juice", "g": 5 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари картоплю й розімни з гарячим молоком і маслом.",
+        "Рибу посоли й запечи при 200 °C 15 хв, збризни лимонним соком.",
+        "Горошок звари 3 хв і подавай усе разом."
+      ]
+    },
+    {
+      "id": "chicken_schnitzel_salad",
+      "name": "Курячий шніцель з овочевим салатом",
+      "cuisine": "european",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 500 }, { "id": "egg", "g": 50 }, { "id": "flour_wheat", "g": 30 },
+        { "id": "bread_wholegrain", "g": 70 }, { "id": "sunflower_oil", "g": 20 }, { "id": "cucumber", "g": 300 },
+        { "id": "tomato", "g": 300 }, { "id": "herbs", "g": 10 }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Відбий філе тонко, посоли й поперчи.",
+        "Обваляй у борошні, яйці й подрібненому сухому хлібі.",
+        "Смаж на олії по 3–4 хв з кожного боку.",
+        "Наріж овочі на салат, посоли й посип зеленню."
+      ]
+    },
+    {
+      "id": "muesli_banana",
+      "name": "Мюслі з молоком, бананом і родзинками",
+      "cuisine": "european",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oats", "g": 60 }, { "id": "milk_1_5", "g": 200 }, { "id": "banana", "g": 100 },
+        { "id": "raisins", "g": 15 }, { "id": "walnuts", "g": 10 }
+      ],
+      "steps": [
+        "Залий пластівці холодним молоком на 5 хв.",
+        "Додай банан, родзинки й горіхи."
+      ]
+    },
+    {
+      "id": "turkey_sandwich",
+      "name": "Сендвіч з індичкою, сиром і овочами",
+      "cuisine": "european",
+      "meal": ["lunch", "snack"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 90 }, { "id": "turkey_breast", "g": 80 }, { "id": "cheese_hard", "g": 20 },
+        { "id": "tomato", "g": 80 }, { "id": "lettuce", "g": 20 }, { "id": "mustard", "g": 5 }
+      ],
+      "steps": [
+        "Запечи або звари індичку 15 хв (або візьми з учорашнього), наріж тонко.",
+        "Змасти хліб гірчицею, виклади салат, індичку, сир і помідор."
+      ]
+    },
+    {
+      "id": "spaghetti_bolognese",
+      "name": "Спагеті болоньєзе",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pasta_regular", "g": 320 }, { "id": "beef_mince", "g": 400 }, { "id": "tomato_canned", "g": 400 },
+        { "id": "onion", "g": 80 }, { "id": "carrot", "g": 80 }, { "id": "garlic", "g": 10 },
+        { "id": "olive_oil", "g": 10 }, { "id": "parmesan", "g": 30 }, { "id": "italian_herbs" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж цибулю й моркву на олії 4 хв, додай часник і фарш, смаж 8 хв.",
+        "Додай томати й трави, тушкуй під кришкою 20 хв.",
+        "Звари спагеті аль денте.",
+        "Подавай із соусом і пармезаном."
+      ]
+    },
+    {
+      "id": "carbonara_turkey",
+      "name": "Паста карбонара з індичкою",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pasta_regular", "g": 85 }, { "id": "turkey_breast", "g": 70 }, { "id": "egg", "g": 50 },
+        { "id": "parmesan", "g": 15 }, { "id": "garlic", "g": 3 }, { "id": "olive_oil", "g": 3 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари пасту, залиш 50 мл води.",
+        "Індичку наріж смужками й обсмаж з часником 5 хв.",
+        "Збий яйце з пармезаном і перцем.",
+        "Зніми сковороду з вогню, змішай пасту, індичку, яєчну суміш і трохи води, щоб вийшов кремовий соус."
+      ]
+    },
+    {
+      "id": "pasta_tuna_tomato",
+      "name": "Паста з тунцем, томатами й оливками",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pasta_regular", "g": 85 }, { "id": "tuna_canned", "g": 80 }, { "id": "tomato_canned", "g": 150 },
+        { "id": "olives", "g": 20 }, { "id": "garlic", "g": 3 }, { "id": "olive_oil", "g": 5 },
+        { "id": "italian_herbs" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари пасту.",
+        "Прогрій часник на олії, додай томати й трави, тушкуй 7 хв.",
+        "Додай тунця й оливки, змішай з пастою."
+      ]
+    },
+    {
+      "id": "risotto_mushrooms",
+      "name": "Різото з печерицями",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice", "g": 300 }, { "id": "mushrooms", "g": 400 }, { "id": "onion", "g": 80 },
+        { "id": "parmesan", "g": 40 }, { "id": "butter", "g": 15 }, { "id": "water" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж цибулю на маслі 3 хв, додай гриби — ще 6 хв.",
+        "Всип рис, прогрій 2 хв.",
+        "Поступово доливай гарячу воду по черпаку, помішуючи, 18–20 хв.",
+        "Вмішай пармезан, посоли й дай постояти 2 хв."
+      ]
+    },
+    {
+      "id": "lasagna_light",
+      "name": "Лазанья з яловичиною",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 6, "time_min": 80, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pasta_regular", "g": 220 }, { "id": "beef_mince", "g": 450 }, { "id": "tomato_canned", "g": 400 },
+        { "id": "onion", "g": 80 }, { "id": "milk_1_5", "g": 400 }, { "id": "flour_wheat", "g": 30 },
+        { "id": "butter", "g": 20 }, { "id": "cheese_hard", "g": 80 }, { "id": "italian_herbs" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж фарш з цибулею, додай томати й трави, тушкуй 15 хв.",
+        "Для соусу розтопи масло, прогрій борошно, влий молоко й вари до загущення.",
+        "Виклади шарами листи пасти, м'ясний соус і білий соус, зверху — сир.",
+        "Запікай при 190 °C 40 хв під фольгою, потім 10 хв без неї."
+      ]
+    },
+    {
+      "id": "minestrone",
+      "name": "Мінестроне з квасолею і пастою",
+      "cuisine": "italian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "zucchini", "g": 200 }, { "id": "carrot", "g": 100 }, { "id": "celery", "g": 50 },
+        { "id": "potato", "g": 200 }, { "id": "white_beans_cooked", "g": 200 }, { "id": "tomato_canned", "g": 400 },
+        { "id": "pasta_regular", "g": 80 }, { "id": "olive_oil", "g": 10 }, { "id": "onion", "g": 60 },
+        { "id": "water" }, { "id": "italian_herbs" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж цибулю, моркву й селеру на олії 5 хв.",
+        "Додай картоплю, томати й 1,2 л води, вари 10 хв.",
+        "Поклади кабачок, квасолю й пасту, вари ще 10 хв.",
+        "Посоли й додай трави."
+      ]
+    },
+    {
+      "id": "caprese",
+      "name": "Капрезе з моцарелою і томатами",
+      "cuisine": "italian",
+      "meal": ["snack", "dinner"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "mozzarella", "g": 80 }, { "id": "tomato", "g": 200 }, { "id": "herbs", "g": 5 },
+        { "id": "olive_oil", "g": 5 }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Наріж томати й моцарелу кружальцями, виклади по черзі.",
+        "Посоли, поперчи, полий олією й посип зеленню (ідеально — базилік)."
+      ]
+    },
+    {
+      "id": "lavash_pizza",
+      "name": "Піца на лаваші з куркою і грибами",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner", "snack"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lavash", "g": 60 }, { "id": "tomato_paste", "g": 20 }, { "id": "mozzarella", "g": 50 },
+        { "id": "chicken_breast", "g": 60 }, { "id": "mushrooms", "g": 50 }, { "id": "italian_herbs" }
+      ],
+      "steps": [
+        "Звари або обсмаж курку, наріж.",
+        "Змасти лаваш томатною пастою з травами, виклади курку, гриби й моцарелу.",
+        "Запікай при 220 °C 7–8 хв."
+      ]
+    },
+    {
+      "id": "chicken_cacciatore",
+      "name": "Курка по-мисливськи з томатами й перцем",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 600 }, { "id": "tomato_canned", "g": 400 }, { "id": "bell_pepper", "g": 200 },
+        { "id": "onion", "g": 100 }, { "id": "mushrooms", "g": 200 }, { "id": "olive_oil", "g": 10 },
+        { "id": "garlic", "g": 10 }, { "id": "italian_herbs" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж курку на олії до рум'яності.",
+        "Додай цибулю, перець, гриби й часник, ще 5 хв.",
+        "Влий томати, додай трави, тушкуй під кришкою 25 хв."
+      ]
+    },
+    {
+      "id": "pasta_chicken_broccoli_cream",
+      "name": "Паста з куркою і броколі у вершковому соусі",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pasta_regular", "g": 300 }, { "id": "chicken_breast", "g": 400 }, { "id": "broccoli", "g": 400 },
+        { "id": "cream_10", "g": 200 }, { "id": "parmesan", "g": 30 }, { "id": "garlic", "g": 5 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари пасту, за 3 хв до готовності додай броколі.",
+        "Обсмаж курку з часником 6 хв.",
+        "Влий вершки, прогрій, вмішай пармезан.",
+        "Змішай з пастою й броколі."
+      ]
+    },
+    {
+      "id": "pasta_shrimp_tomato",
+      "name": "Паста з креветками і томатами",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pasta_regular", "g": 85 }, { "id": "shrimp", "g": 120 }, { "id": "tomato", "g": 150 },
+        { "id": "garlic", "g": 4 }, { "id": "olive_oil", "g": 5 }, { "id": "chili" },
+        { "id": "herbs", "g": 5 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари пасту.",
+        "Прогрій часник і чилі на олії, додай нарізані томати — 4 хв.",
+        "Поклади креветки, готуй 3 хв, змішай з пастою й зеленню."
+      ]
+    },
+    {
+      "id": "bruschetta_tomato",
+      "name": "Брускета з томатами і моцарелою",
+      "cuisine": "italian",
+      "meal": ["snack", "breakfast"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 60 }, { "id": "tomato", "g": 120 }, { "id": "mozzarella", "g": 40 },
+        { "id": "garlic", "g": 2 }, { "id": "olive_oil", "g": 5 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Підсуш хліб на сухій сковороді, натри часником.",
+        "Виклади нарізані томати з олією й сіллю та шматочки моцарели."
+      ]
+    },
+    {
+      "id": "meatballs_spaghetti",
+      "name": "Тефтелі в томатному соусі зі спагеті",
+      "cuisine": "italian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_mince", "g": 400 }, { "id": "egg", "g": 50 }, { "id": "onion", "g": 80 },
+        { "id": "tomato_canned", "g": 400 }, { "id": "pasta_regular", "g": 300 }, { "id": "parmesan", "g": 20 },
+        { "id": "garlic", "g": 5 }, { "id": "italian_herbs" }, { "id": "salt" },
+        { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Змішай фарш, яйце, половину тертої цибулі, сіль і перець, сформуй 16 тефтелей.",
+        "Решту цибулі й часник обсмаж, додай томати й трави.",
+        "Поклади тефтелі в соус і тушкуй під кришкою 20 хв.",
+        "Подавай зі спагеті й пармезаном."
+      ]
+    },
+    {
+      "id": "teriyaki_chicken_rice",
+      "name": "Курка теріякі з рисом і броколі",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 500 }, { "id": "soy_sauce", "g": 40 }, { "id": "honey", "g": 20 },
+        { "id": "ginger", "g": 10 }, { "id": "garlic", "g": 5 }, { "id": "rice", "g": 280 },
+        { "id": "broccoli", "g": 300 }, { "id": "sesame", "g": 8 }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Курку наріж і обсмаж на сухій антипригарній сковороді 7 хв.",
+        "Додай соєвий соус, мед, імбир і часник, уварюй 3 хв до глазурі.",
+        "Броколі звари на пару 5 хв. Подавай з рисом, посип кунжутом."
+      ]
+    },
+    {
+      "id": "egg_fried_rice",
+      "name": "Смажений рис з яйцем і овочами",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice", "g": 70 }, { "id": "egg", "g": 100 }, { "id": "green_peas", "g": 60 },
+        { "id": "carrot", "g": 50 }, { "id": "soy_sauce", "g": 15 }, { "id": "sunflower_oil", "g": 7 },
+        { "id": "herbs", "g": 5 }
+      ],
+      "steps": [
+        "Звари рис заздалегідь (найкраще вчорашній).",
+        "Обсмаж моркву й горошок 3 хв, відсунь, збий на сковороді яйця.",
+        "Додай рис і соєвий соус, смаж 3 хв, посип зеленою цибулею."
+      ]
+    },
+    {
+      "id": "pad_thai_chicken",
+      "name": "Пад-тай з куркою",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice_noodles", "g": 80 }, { "id": "chicken_breast", "g": 120 }, { "id": "egg", "g": 50 },
+        { "id": "peanuts", "g": 15 }, { "id": "cabbage", "g": 60 }, { "id": "carrot", "g": 50 },
+        { "id": "soy_sauce", "g": 15 }, { "id": "lemon_juice", "g": 10 }, { "id": "sugar", "g": 5 },
+        { "id": "sunflower_oil", "g": 5 }
+      ],
+      "steps": [
+        "Залий локшину окропом на 8 хв.",
+        "Обсмаж курку смужками 5 хв, додай овочі — ще 2 хв, збий яйце.",
+        "Додай локшину, соєвий соус, лимонний сік і цукор, перемішай.",
+        "Посип подрібненим арахісом."
+      ]
+    },
+    {
+      "id": "soba_beef",
+      "name": "Соба з яловичиною і овочами",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "soba", "g": 80 }, { "id": "beef_lean", "g": 120 }, { "id": "bell_pepper", "g": 100 },
+        { "id": "cucumber", "g": 60 }, { "id": "soy_sauce", "g": 15 }, { "id": "sesame", "g": 5 },
+        { "id": "garlic", "g": 3 }, { "id": "sunflower_oil", "g": 5 }
+      ],
+      "steps": [
+        "Звари собу 5 хв, промий холодною водою.",
+        "Яловичину наріж тонко й обсмаж 3 хв на сильному вогні з часником.",
+        "Додай перець, через 2 хв — локшину й соєвий соус.",
+        "Подавай з огірком і кунжутом."
+      ]
+    },
+    {
+      "id": "chicken_coconut_curry",
+      "name": "Куряче каррі на кокосовому молоці з рисом",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 500 }, { "id": "coconut_milk_light", "g": 400 }, { "id": "onion", "g": 100 },
+        { "id": "bell_pepper", "g": 200 }, { "id": "tomato_paste", "g": 20 }, { "id": "rice", "g": 280 },
+        { "id": "curry" }, { "id": "ginger", "g": 10 }, { "id": "garlic", "g": 5 },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж цибулю, часник, імбир і каррі 2 хв.",
+        "Додай курку, через 5 хв — перець і томатну пасту.",
+        "Влий кокосове молоко й тушкуй 12 хв, посоли."
+      ]
+    },
+    {
+      "id": "sweet_sour_pork",
+      "name": "Свинина в кисло-солодкому соусі з рисом",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pork_tenderloin", "g": 500 }, { "id": "bell_pepper", "g": 200 }, { "id": "onion", "g": 100 },
+        { "id": "tomato_paste", "g": 30 }, { "id": "honey", "g": 20 }, { "id": "soy_sauce", "g": 30 },
+        { "id": "vinegar" }, { "id": "rice", "g": 280 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "garlic", "g": 5 }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж свинину кубиками 6 хв.",
+        "Додай цибулю й перець — 3 хв.",
+        "Влий соус із пасти, меду, соєвого соусу, оцту й 100 мл води, уварюй 3 хв."
+      ]
+    },
+    {
+      "id": "shrimp_egg_noodles",
+      "name": "Яєчна локшина з креветками і капустою",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg_noodles", "g": 80 }, { "id": "shrimp", "g": 120 }, { "id": "cabbage", "g": 100 },
+        { "id": "carrot", "g": 50 }, { "id": "soy_sauce", "g": 15 }, { "id": "garlic", "g": 3 },
+        { "id": "sunflower_oil", "g": 7 }
+      ],
+      "steps": [
+        "Звари локшину.",
+        "Обсмаж капусту й моркву 4 хв, додай часник і креветки — 3 хв.",
+        "Додай локшину й соєвий соус, перемішай на вогні."
+      ]
+    },
+    {
+      "id": "korean_carrot_chicken",
+      "name": "Салат з корейською морквою і куркою",
+      "cuisine": "asian",
+      "meal": ["dinner", "lunch"],
+      "servings": 3, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "carrot", "g": 300 }, { "id": "chicken_breast", "g": 300 }, { "id": "garlic", "g": 8 },
+        { "id": "sunflower_oil", "g": 20 }, { "id": "vinegar" }, { "id": "coriander" },
+        { "id": "chili" }, { "id": "soy_sauce", "g": 15 }, { "id": "sugar", "g": 5 }
+      ],
+      "steps": [
+        "Звари курку й розбери на волокна.",
+        "Моркву натри соломкою, перетри з цукром і сіллю, додай часник, оцет і коріандр.",
+        "Розігрій олію з чилі й залий моркву.",
+        "Змішай з куркою й соєвим соусом, дай настоятися 10 хв."
+      ]
+    },
+    {
+      "id": "chinese_rice_chicken_veg",
+      "name": "Рис з куркою і овочевою сумішшю по-китайськи",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice", "g": 280 }, { "id": "chicken_breast", "g": 400 }, { "id": "veg_mix", "g": 400 },
+        { "id": "soy_sauce", "g": 40 }, { "id": "ginger", "g": 5 }, { "id": "garlic", "g": 5 },
+        { "id": "sunflower_oil", "g": 15 }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж курку з часником та імбиром 5 хв.",
+        "Додай овочеву суміш, смаж 6 хв.",
+        "Додай рис і соєвий соус, перемішай."
+      ]
+    },
+    {
+      "id": "chicken_ramen_home",
+      "name": "Домашній рамен з куркою і яйцем",
+      "cuisine": "asian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 300 }, { "id": "egg_noodles", "g": 200 }, { "id": "egg", "g": 200 },
+        { "id": "spinach", "g": 100 }, { "id": "soy_sauce", "g": 40 }, { "id": "ginger", "g": 10 },
+        { "id": "garlic", "g": 5 }, { "id": "herbs", "g": 10 }, { "id": "water" }
+      ],
+      "steps": [
+        "Звари курку в 1,5 л води з імбиром і часником 25 хв, дістань і наріж.",
+        "Яйця звари 7 хв, остуди й розріж навпіл.",
+        "У бульйон додай соєвий соус і локшину — 4 хв, наприкінці шпинат.",
+        "Розлий у миски з куркою, яйцем і зеленою цибулею."
+      ]
+    },
+    {
+      "id": "dal_rice",
+      "name": "Індійський дал з рисом",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lentils_red", "g": 200 }, { "id": "tomato_canned", "g": 400 }, { "id": "onion", "g": 100 },
+        { "id": "coconut_milk_light", "g": 200 }, { "id": "rice", "g": 250 }, { "id": "garlic", "g": 10 },
+        { "id": "ginger", "g": 10 }, { "id": "curry" }, { "id": "cumin" },
+        { "id": "salt" }, { "id": "water" }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж цибулю, часник, імбир і спеції 3 хв.",
+        "Додай сочевицю, томати й 600 мл води, вари 20 хв.",
+        "Влий кокосове молоко, посоли й прогрій."
+      ]
+    },
+    {
+      "id": "tikka_masala",
+      "name": "Курка тікка-масала з рисом",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 500 }, { "id": "greek_yogurt", "g": 150 }, { "id": "tomato_canned", "g": 400 },
+        { "id": "onion", "g": 100 }, { "id": "rice", "g": 280 }, { "id": "garlic", "g": 10 },
+        { "id": "ginger", "g": 10 }, { "id": "curry" }, { "id": "paprika" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Замаринуй курку в половині йогурту зі спеціями на 15 хв.",
+        "Обсмаж курку 6 хв, додай цибулю, часник і імбир.",
+        "Влий томати, тушкуй 15 хв, вмішай решту йогурту.",
+        "Подавай з рисом."
+      ]
+    },
+    {
+      "id": "tofu_rice_noodle_bowl",
+      "name": "Боул з тофу і рисовою локшиною",
+      "cuisine": "asian",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tofu", "g": 150 }, { "id": "rice_noodles", "g": 70 }, { "id": "cucumber", "g": 80 },
+        { "id": "carrot", "g": 60 }, { "id": "peanuts", "g": 10 }, { "id": "soy_sauce", "g": 15 },
+        { "id": "lemon_juice", "g": 10 }, { "id": "sunflower_oil", "g": 5 }
+      ],
+      "steps": [
+        "Залий локшину окропом на 8 хв.",
+        "Тофу наріж кубиками й обсмаж до скоринки, полий соєвим соусом.",
+        "Виклади в миску локшину, тофу, огірок і моркву соломкою.",
+        "Збризни лимонним соком, посип арахісом."
+      ]
+    },
+    {
+      "id": "tamagoyaki_rice",
+      "name": "Японський омлет з рисом",
+      "cuisine": "asian",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 150 }, { "id": "rice", "g": 50 }, { "id": "soy_sauce", "g": 10 },
+        { "id": "sugar", "g": 4 }, { "id": "sunflower_oil", "g": 3 }, { "id": "cucumber", "g": 60 }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Збий яйця з соєвим соусом і цукром.",
+        "Смаж тонкими шарами, згортаючи кожен у рулет.",
+        "Наріж і подавай з рисом та огірком."
+      ]
+    },
+    {
+      "id": "chakhokhbili",
+      "name": "Чахохбілі з куркою",
+      "cuisine": "georgian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 600 }, { "id": "tomato", "g": 500 }, { "id": "onion", "g": 200 },
+        { "id": "herbs", "g": 30 }, { "id": "garlic", "g": 10 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "khmeli_suneli" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Обсмаж курку на сухій сковороді до рум'яності.",
+        "Додай цибулю півкільцями й олію, тушкуй 7 хв.",
+        "Поклади нарізані помідори й хмелі-сунелі, тушкуй під кришкою 25 хв.",
+        "Наприкінці додай часник і багато зелені."
+      ]
+    },
+    {
+      "id": "lobio",
+      "name": "Лобіо з квасолею і горіхами",
+      "cuisine": "georgian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kidney_beans_cooked", "g": 500 }, { "id": "onion", "g": 100 }, { "id": "walnuts", "g": 40 },
+        { "id": "herbs", "g": 20 }, { "id": "garlic", "g": 8 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "khmeli_suneli" }, { "id": "vinegar" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж цибулю на олії 5 хв.",
+        "Додай квасолю з трохи рідини, частину розімни, тушкуй 7 хв.",
+        "Вмішай подрібнені горіхи, часник, спеції й краплю оцту.",
+        "Посип зеленню. Смачно і теплим, і холодним."
+      ]
+    },
+    {
+      "id": "khachapuri_lavash",
+      "name": "Ліниві хачапурі в лаваші",
+      "cuisine": "georgian",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lavash", "g": 60 }, { "id": "suluguni", "g": 50 }, { "id": "egg", "g": 50 },
+        { "id": "herbs", "g": 5 }
+      ],
+      "steps": [
+        "Змішай тертий сулугуні з яйцем.",
+        "Виклади на лаваш, згорни конвертом.",
+        "Обсмаж на сухій сковороді під кришкою по 3 хв з кожного боку."
+      ]
+    },
+    {
+      "id": "chashushuli",
+      "name": "Чашушулі з яловичиною",
+      "cuisine": "georgian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 70, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_lean", "g": 500 }, { "id": "tomato", "g": 500 }, { "id": "onion", "g": 150 },
+        { "id": "bell_pepper", "g": 200 }, { "id": "herbs", "g": 20 }, { "id": "garlic", "g": 10 },
+        { "id": "sunflower_oil", "g": 10 }, { "id": "chili" }, { "id": "khmeli_suneli" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж яловичину кубиками 6 хв.",
+        "Додай цибулю й перець, ще 5 хв.",
+        "Поклади помідори й спеції, тушкуй під кришкою 50 хв до м'якості.",
+        "Додай часник і зелень."
+      ]
+    },
+    {
+      "id": "pkhali_spinach",
+      "name": "Пхалі зі шпинату і волоських горіхів",
+      "cuisine": "georgian",
+      "meal": ["snack", "dinner"],
+      "servings": 3, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "spinach", "g": 400 }, { "id": "walnuts", "g": 60 }, { "id": "garlic", "g": 5 },
+        { "id": "herbs", "g": 15 }, { "id": "onion", "g": 40 }, { "id": "khmeli_suneli" },
+        { "id": "vinegar" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Бланшуй шпинат 2 хв, віджми й подрібни.",
+        "Горіхи, часник, цибулю й зелень подрібни блендером.",
+        "Змішай зі шпинатом, спеціями й краплею оцту, сформуй кульки."
+      ]
+    },
+    {
+      "id": "ajapsandali",
+      "name": "Аджапсандалі з овочів",
+      "cuisine": "georgian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 50, "difficulty": "easy",
+      "ingredients": [
+        { "id": "eggplant", "g": 400 }, { "id": "bell_pepper", "g": 300 }, { "id": "tomato", "g": 400 },
+        { "id": "potato", "g": 300 }, { "id": "onion", "g": 150 }, { "id": "sunflower_oil", "g": 20 },
+        { "id": "herbs", "g": 20 }, { "id": "garlic", "g": 10 }, { "id": "khmeli_suneli" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Баклажани наріж кубиками, посоли на 10 хв і віджми.",
+        "Обсмаж цибулю, потім баклажани й перець.",
+        "Додай картоплю й помідори, тушкуй під кришкою 30 хв.",
+        "Наприкінці — часник, зелень і спеції."
+      ]
+    },
+    {
+      "id": "chicken_tabaka_potato",
+      "name": "Курча тапака з печеною картоплею",
+      "cuisine": "georgian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 60, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_thigh", "g": 600 }, { "id": "potato", "g": 600 }, { "id": "garlic", "g": 15 },
+        { "id": "sunflower_oil", "g": 15 }, { "id": "paprika" }, { "id": "khmeli_suneli" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Натри курку сіллю, паприкою й хмелі-сунелі.",
+        "Смаж під гнітом на сковороді по 10 хв з кожного боку.",
+        "Картоплю часточками з олією запікай при 200 °C 35 хв.",
+        "Полий курку часником, розтертим з ложкою води."
+      ]
+    },
+    {
+      "id": "kharcho",
+      "name": "Суп харчо",
+      "cuisine": "georgian",
+      "meal": ["lunch"],
+      "servings": 4, "time_min": 70, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_lean", "g": 400 }, { "id": "rice", "g": 100 }, { "id": "onion", "g": 150 },
+        { "id": "tomato_paste", "g": 50 }, { "id": "walnuts", "g": 30 }, { "id": "garlic", "g": 10 },
+        { "id": "herbs", "g": 20 }, { "id": "water" }, { "id": "khmeli_suneli" },
+        { "id": "chili" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари яловичину в 1,6 л води 40 хв.",
+        "Додай рис і обсмажену цибулю, вари 15 хв.",
+        "Поклади томатну пасту, подрібнені горіхи й спеції, вари 5 хв.",
+        "Наприкінці — часник і зелень."
+      ]
+    },
+    {
+      "id": "mtsvadi_lavash",
+      "name": "Мцваді зі свинини з лавашем і цибулею",
+      "cuisine": "georgian",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pork_tenderloin", "g": 600 }, { "id": "onion", "g": 200 }, { "id": "tomato", "g": 300 },
+        { "id": "lavash", "g": 120 }, { "id": "vinegar" }, { "id": "herbs", "g": 10 },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Свинину наріж великими кубиками, змішай з половиною цибулі, сіллю й перцем, маринуй 30 хв (можна на ніч).",
+        "Нанизуй на шпажки й запікай на грилі або в духовці при 220 °C 20 хв.",
+        "Решту цибулі замаринуй в оцті.",
+        "Подавай з лавашем, помідорами й зеленню."
+      ]
+    },
+    {
+      "id": "burrito_chicken",
+      "name": "Буріто з куркою, рисом і квасолею",
+      "cuisine": "mexican",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tortilla", "g": 60 }, { "id": "chicken_breast", "g": 120 }, { "id": "rice", "g": 40 },
+        { "id": "kidney_beans_cooked", "g": 80 }, { "id": "corn", "g": 40 }, { "id": "tomato", "g": 80 },
+        { "id": "cheese_hard", "g": 20 }, { "id": "paprika" }, { "id": "cumin" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж курку зі спеціями 6 хв, наріж.",
+        "Прогрій квасолю з кукурудзою.",
+        "Виклади все на тортилью, посип сиром, згорни й підрум'ян на сухій сковороді."
+      ]
+    },
+    {
+      "id": "quesadilla_chicken",
+      "name": "Кесадилья з куркою і перцем",
+      "cuisine": "mexican",
+      "meal": ["lunch", "dinner", "snack"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tortilla", "g": 120 }, { "id": "chicken_breast", "g": 100 }, { "id": "cheese_hard", "g": 35 },
+        { "id": "bell_pepper", "g": 80 }, { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж курку смужками з паприкою й перцем 6 хв.",
+        "Виклади на тортилью, посип сиром, накрий другою.",
+        "Підрум'ян на сухій сковороді по 2 хв з кожного боку й розріж на трикутники."
+      ]
+    },
+    {
+      "id": "beef_tacos",
+      "name": "Тако з яловичиною і свіжими овочами",
+      "cuisine": "mexican",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tortilla", "g": 120 }, { "id": "beef_mince", "g": 120 }, { "id": "lettuce", "g": 40 },
+        { "id": "tomato", "g": 80 }, { "id": "sour_cream_15", "g": 30 }, { "id": "onion", "g": 30 },
+        { "id": "cumin" }, { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж фарш з цибулею й спеціями 8 хв.",
+        "Прогрій тортильї на сухій сковороді.",
+        "Виклади фарш, салат і помідори, додай ложку сметани."
+      ]
+    },
+    {
+      "id": "chili_sin_carne",
+      "name": "Чилі з квасолею без м'яса з рисом",
+      "cuisine": "mexican",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kidney_beans_cooked", "g": 400 }, { "id": "corn", "g": 200 }, { "id": "tomato_canned", "g": 400 },
+        { "id": "bell_pepper", "g": 200 }, { "id": "onion", "g": 100 }, { "id": "rice", "g": 250 },
+        { "id": "sunflower_oil", "g": 10 }, { "id": "garlic", "g": 8 }, { "id": "cumin" },
+        { "id": "paprika" }, { "id": "chili" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж цибулю й перець 5 хв, додай часник і спеції.",
+        "Поклади квасолю, кукурудзу й томати, тушкуй 15 хв.",
+        "Подавай з рисом."
+      ]
+    },
+    {
+      "id": "mexican_rice_chicken",
+      "name": "Мексиканський рис з куркою і кукурудзою",
+      "cuisine": "mexican",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice", "g": 280 }, { "id": "chicken_thigh", "g": 500 }, { "id": "corn", "g": 200 },
+        { "id": "bell_pepper", "g": 200 }, { "id": "tomato_paste", "g": 40 }, { "id": "onion", "g": 80 },
+        { "id": "sunflower_oil", "g": 10 }, { "id": "water" }, { "id": "cumin" },
+        { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж курку шматками 6 хв, додай цибулю й перець.",
+        "Всип рис, томатну пасту й спеції, прогрій 2 хв.",
+        "Залий 600 мл окропу, додай кукурудзу, посоли.",
+        "Томи під кришкою 20 хв."
+      ]
+    },
+    {
+      "id": "huevos_rancheros",
+      "name": "Яйця по-ранчерськи з квасолею",
+      "cuisine": "mexican",
+      "meal": ["breakfast", "lunch"],
+      "servings": 1, "time_min": 15, "difficulty": "easy",
+      "ingredients": [
+        { "id": "egg", "g": 100 }, { "id": "kidney_beans_cooked", "g": 100 }, { "id": "tomato_canned", "g": 150 },
+        { "id": "tortilla", "g": 60 }, { "id": "cheese_hard", "g": 15 }, { "id": "onion", "g": 30 },
+        { "id": "cumin" }, { "id": "chili" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж цибулю, додай томати, квасолю й спеції, тушкуй 5 хв.",
+        "Зроби заглиблення й розбий яйця, готуй під кришкою 4 хв.",
+        "Посип сиром і подавай з тортильєю."
+      ]
+    },
+    {
+      "id": "fajitas_chicken",
+      "name": "Фахітас з куркою і перцем",
+      "cuisine": "mexican",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 500 }, { "id": "bell_pepper", "g": 400 }, { "id": "onion", "g": 150 },
+        { "id": "tortilla", "g": 240 }, { "id": "greek_yogurt", "g": 100 }, { "id": "sunflower_oil", "g": 10 },
+        { "id": "lemon_juice", "g": 15 }, { "id": "paprika" }, { "id": "cumin" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Курку, перець і цибулю наріж смужками, змішай зі спеціями й лимонним соком.",
+        "Смаж на сильному вогні 8 хв.",
+        "Подавай у теплих тортильях з йогуртом."
+      ]
+    },
+    {
+      "id": "bean_corn_salad",
+      "name": "Салат з квасолею, кукурудзою і перцем",
+      "cuisine": "mexican",
+      "meal": ["snack", "dinner"],
+      "servings": 2, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kidney_beans_cooked", "g": 200 }, { "id": "corn", "g": 150 }, { "id": "tomato", "g": 150 },
+        { "id": "bell_pepper", "g": 100 }, { "id": "onion", "g": 30 }, { "id": "olive_oil", "g": 10 },
+        { "id": "lemon_juice", "g": 10 }, { "id": "herbs", "g": 10 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Наріж помідор, перець і цибулю.",
+        "Змішай з квасолею й кукурудзою, заправ олією, лимонним соком і сіллю, посип зеленню."
+      ]
+    },
+    {
+      "id": "shawarma_home",
+      "name": "Домашня шаурма з куркою",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lavash", "g": 80 }, { "id": "chicken_thigh", "g": 150 }, { "id": "cabbage", "g": 80 },
+        { "id": "tomato", "g": 80 }, { "id": "cucumber", "g": 60 }, { "id": "greek_yogurt", "g": 50 },
+        { "id": "garlic", "g": 3 }, { "id": "paprika" }, { "id": "cumin" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж курку зі спеціями 8 хв, наріж смужками.",
+        "Змішай йогурт з часником — соус.",
+        "Виклади на лаваш соус, капусту, овочі й курку, щільно згорни.",
+        "Підрум'ян на сухій сковороді по 2 хв."
+      ]
+    },
+    {
+      "id": "falafel_pita",
+      "name": "Запечений фалафель у піті з тахіні",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chickpeas_cooked", "g": 400 }, { "id": "onion", "g": 80 }, { "id": "garlic", "g": 8 },
+        { "id": "herbs", "g": 30 }, { "id": "flour_wheat", "g": 30 }, { "id": "olive_oil", "g": 15 },
+        { "id": "tahini", "g": 30 }, { "id": "pita", "g": 240 }, { "id": "tomato", "g": 200 },
+        { "id": "cucumber", "g": 200 }, { "id": "lemon_juice", "g": 15 }, { "id": "cumin" },
+        { "id": "coriander" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Подрібни нут, цибулю, часник і зелень блендером, додай борошно, спеції й сіль.",
+        "Сформуй 16 кульок, змасти олією й запікай при 200 °C 25 хв, перевернувши.",
+        "Розведи тахіні лимонним соком і водою.",
+        "Подавай у піті з овочами й соусом."
+      ]
+    },
+    {
+      "id": "couscous_chicken_veg",
+      "name": "Кус-кус з куркою і овочами",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 30, "difficulty": "easy",
+      "ingredients": [
+        { "id": "couscous", "g": 240 }, { "id": "chicken_breast", "g": 500 }, { "id": "zucchini", "g": 300 },
+        { "id": "carrot", "g": 150 }, { "id": "onion", "g": 100 }, { "id": "olive_oil", "g": 15 },
+        { "id": "water" }, { "id": "cumin" }, { "id": "paprika" },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Залий кус-кус 300 мл окропу з сіллю, накрий на 5 хв.",
+        "Обсмаж курку зі спеціями 6 хв.",
+        "Додай цибулю, моркву й кабачок, тушкуй 8 хв.",
+        "Змішай з кус-кусом."
+      ]
+    },
+    {
+      "id": "tabbouleh",
+      "name": "Табуле з булгуром і зеленню",
+      "cuisine": "middle_east",
+      "meal": ["snack", "dinner", "lunch"],
+      "servings": 2, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bulgur", "g": 60 }, { "id": "tomato", "g": 200 }, { "id": "cucumber", "g": 150 },
+        { "id": "herbs", "g": 40 }, { "id": "lemon_juice", "g": 20 }, { "id": "olive_oil", "g": 15 },
+        { "id": "onion", "g": 30 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Залий булгур окропом на 15 хв, відкинь на сито.",
+        "Дрібно наріж овочі й багато зелені.",
+        "Змішай, заправ лимонним соком, олією й сіллю."
+      ]
+    },
+    {
+      "id": "lamb_chickpea_stew",
+      "name": "Тушкована баранина з нутом",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 80, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lamb_lean", "g": 500 }, { "id": "chickpeas_cooked", "g": 300 }, { "id": "tomato_canned", "g": 400 },
+        { "id": "onion", "g": 100 }, { "id": "carrot", "g": 100 }, { "id": "garlic", "g": 10 },
+        { "id": "sunflower_oil", "g": 10 }, { "id": "water" }, { "id": "cumin" },
+        { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж баранину кубиками 6 хв.",
+        "Додай цибулю, моркву, часник і спеції, ще 4 хв.",
+        "Влий томати й 200 мл води, тушкуй під кришкою 50 хв.",
+        "Додай нут і тушкуй ще 10 хв."
+      ]
+    },
+    {
+      "id": "kofta_bulgur",
+      "name": "Кофта з яловичини з булгуром і йогуртом",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "beef_mince", "g": 500 }, { "id": "onion", "g": 80 }, { "id": "herbs", "g": 20 },
+        { "id": "bulgur", "g": 200 }, { "id": "greek_yogurt", "g": 120 }, { "id": "cucumber", "g": 200 },
+        { "id": "garlic", "g": 3 }, { "id": "cumin" }, { "id": "coriander" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Змішай фарш з тертою цибулею, зеленню й спеціями, сформуй ковбаски.",
+        "Запікай при 220 °C 15 хв або на грилі.",
+        "Звари булгур (1:2).",
+        "Змішай йогурт з тертим огірком і часником — соус."
+      ]
+    },
+    {
+      "id": "mujaddara",
+      "name": "Муджадара: сочевиця з рисом і цибулею",
+      "cuisine": "middle_east",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 45, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lentils_red", "g": 150 }, { "id": "rice", "g": 200 }, { "id": "onion", "g": 300 },
+        { "id": "olive_oil", "g": 20 }, { "id": "water" }, { "id": "cumin" },
+        { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Цибулю наріж півкільцями й повільно карамелізуй на олії 20 хв.",
+        "Сочевицю й рис залий 900 мл води зі спеціями, вари під кришкою 20 хв.",
+        "Змішай з половиною цибулі, решту виклади зверху."
+      ]
+    },
+    {
+      "id": "hummus_pita_veg",
+      "name": "Хумус з пітою і овочами",
+      "cuisine": "middle_east",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "hummus", "g": 80 }, { "id": "pita", "g": 60 }, { "id": "cucumber", "g": 100 },
+        { "id": "bell_pepper", "g": 80 }
+      ],
+      "steps": [
+        "Наріж овочі паличками, піту — трикутниками.",
+        "Подавай з хумусом."
+      ]
+    },
+    {
+      "id": "eggplant_yogurt_walnut",
+      "name": "Запечені баклажани з часниковим йогуртом",
+      "cuisine": "middle_east",
+      "meal": ["dinner", "snack"],
+      "servings": 3, "time_min": 40, "difficulty": "easy",
+      "ingredients": [
+        { "id": "eggplant", "g": 600 }, { "id": "greek_yogurt", "g": 200 }, { "id": "garlic", "g": 5 },
+        { "id": "walnuts", "g": 20 }, { "id": "olive_oil", "g": 10 }, { "id": "herbs", "g": 10 },
+        { "id": "salt" }
+      ],
+      "steps": [
+        "Баклажани розріж навпіл, надріж м'якоть, змасти олією й посоли.",
+        "Запікай при 200 °C 30 хв.",
+        "Полий йогуртом з часником, посип горіхами й зеленню."
+      ]
+    },
+    {
+      "id": "peanut_banana_toast",
+      "name": "Тост з арахісовою пастою і бананом",
+      "cuisine": "modern",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 60 }, { "id": "peanut_butter", "g": 20 }, { "id": "banana", "g": 100 },
+        { "id": "cinnamon" }
+      ],
+      "steps": [
+        "Підсуш хліб, змасти арахісовою пастою.",
+        "Виклади кружальця банана, посип корицею."
+      ]
+    },
+    {
+      "id": "oats_peanut_banana",
+      "name": "Вівсянка з арахісовою пастою і бананом",
+      "cuisine": "modern",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oats", "g": 70 }, { "id": "milk_1_5", "g": 250 }, { "id": "peanut_butter", "g": 15 },
+        { "id": "banana", "g": 100 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари пластівці на молоці з дрібкою солі 5 хв.",
+        "Вмішай арахісову пасту, зверху — банан."
+      ]
+    },
+    {
+      "id": "smoothie_oat_milk",
+      "name": "Смузі банан-полуниця на вівсяному молоці",
+      "cuisine": "modern",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oat_milk", "g": 250 }, { "id": "banana", "g": 100 }, { "id": "strawberry", "g": 100 },
+        { "id": "oats", "g": 20 }
+      ],
+      "steps": [
+        "Збий усе блендером до однорідності."
+      ]
+    },
+    {
+      "id": "millet_banana_oatmilk",
+      "name": "Пшоняна каша з бананом на вівсяному молоці",
+      "cuisine": "modern",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "millet", "g": 55 }, { "id": "oat_milk", "g": 250 }, { "id": "banana", "g": 80 },
+        { "id": "water" }, { "id": "honey", "g": 8 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Промий пшоно гарячою водою, звари в 150 мл води 10 хв.",
+        "Влий вівсяне молоко й вари ще 10 хв.",
+        "Додай банан і мед."
+      ]
+    },
+    {
+      "id": "hummus_egg_toast",
+      "name": "Тост з хумусом, яйцем і томатом",
+      "cuisine": "modern",
+      "meal": ["breakfast", "snack"],
+      "servings": 1, "time_min": 12, "difficulty": "easy",
+      "ingredients": [
+        { "id": "bread_wholegrain", "g": 60 }, { "id": "hummus", "g": 40 }, { "id": "egg", "g": 50 },
+        { "id": "tomato", "g": 80 }, { "id": "herbs", "g": 3 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари яйце 7 хв.",
+        "Змасти хліб хумусом, виклади томат і половинки яйця, посип зеленню."
+      ]
+    },
+    {
+      "id": "coconut_rice_banana",
+      "name": "Рисова каша на кокосовому молоці з бананом",
+      "cuisine": "modern",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "rice", "g": 55 }, { "id": "coconut_milk_light", "g": 150 }, { "id": "water" },
+        { "id": "banana", "g": 100 }, { "id": "cinnamon" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари рис у 200 мл води 12 хв.",
+        "Влий кокосове молоко, додай корицю, вари 8 хв.",
+        "Подавай з бананом."
+      ]
+    },
+    {
+      "id": "chicken_hummus_wrap",
+      "name": "Рол з куркою і хумусом",
+      "cuisine": "modern",
+      "meal": ["lunch", "snack"],
+      "servings": 1, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "lavash", "g": 60 }, { "id": "chicken_breast", "g": 110 }, { "id": "hummus", "g": 40 },
+        { "id": "cucumber", "g": 60 }, { "id": "tomato", "g": 60 }, { "id": "lettuce", "g": 20 },
+        { "id": "paprika" }, { "id": "salt" }
+      ],
+      "steps": [
+        "Обсмаж курку з паприкою 8 хв, наріж.",
+        "Змасти лаваш хумусом, виклади овочі й курку, щільно згорни."
+      ]
+    },
+    {
+      "id": "trail_mix",
+      "name": "Жменька горіхів з родзинками",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 1, "difficulty": "easy",
+      "ingredients": [
+        { "id": "almonds", "g": 15 }, { "id": "walnuts", "g": 10 }, { "id": "raisins", "g": 20 }
+      ],
+      "steps": [
+        "Змішай горіхи з родзинками — зручно взяти з собою."
+      ]
+    },
+    {
+      "id": "pear_cheese",
+      "name": "Груша з твердим сиром",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "pear", "g": 170 }, { "id": "cheese_hard", "g": 25 }
+      ],
+      "steps": [
+        "Наріж грушу часточками й подавай із сиром."
+      ]
+    },
+    {
+      "id": "chicken_rice_veg_simple",
+      "name": "Курка з рисом і тушкованими овочами",
+      "cuisine": "modern",
+      "meal": ["lunch", "dinner"],
+      "servings": 4, "time_min": 35, "difficulty": "easy",
+      "ingredients": [
+        { "id": "chicken_breast", "g": 500 }, { "id": "rice", "g": 280 }, { "id": "zucchini", "g": 300 },
+        { "id": "bell_pepper", "g": 200 }, { "id": "carrot", "g": 100 }, { "id": "sunflower_oil", "g": 15 },
+        { "id": "paprika" }, { "id": "salt" }, { "id": "black_pepper" }
+      ],
+      "steps": [
+        "Звари рис.",
+        "Обсмаж курку з паприкою 6 хв.",
+        "Додай овочі, тушкуй 10 хв, посоли й поперчи."
+      ]
+    },
+    {
+      "id": "tuna_potato_salad",
+      "name": "Теплий салат з тунцем, картоплею і квасолею",
+      "cuisine": "modern",
+      "meal": ["lunch", "dinner"],
+      "servings": 2, "time_min": 25, "difficulty": "easy",
+      "ingredients": [
+        { "id": "tuna_canned", "g": 160 }, { "id": "potato", "g": 400 }, { "id": "green_beans", "g": 200 },
+        { "id": "egg", "g": 100 }, { "id": "olive_oil", "g": 10 }, { "id": "mustard", "g": 10 },
+        { "id": "lemon_juice", "g": 10 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари картоплю, стручкову квасолю (5 хв) та яйця.",
+        "Змішай олію, гірчицю й лимонний сік.",
+        "Виклади все разом із тунцем, полий заправкою."
+      ]
+    },
+    {
+      "id": "sunflower_apple_snack",
+      "name": "Яблуко з насінням і медом",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "apple", "g": 180 }, { "id": "sunflower_seeds", "g": 15 }, { "id": "honey", "g": 5 }
+      ],
+      "steps": [
+        "Наріж яблуко, посип насінням, полий медом."
+      ]
+    },
+    {
+      "id": "prunes_kefir",
+      "name": "Кефір з чорносливом",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 3, "difficulty": "easy",
+      "ingredients": [
+        { "id": "kefir_1", "g": 250 }, { "id": "prunes", "g": 30 }
+      ],
+      "steps": [
+        "Наріж чорнослив і змішай з кефіром."
+      ]
+    },
+    {
+      "id": "cherry_oat_porridge",
+      "name": "Вівсянка з вишнею на безлактозному молоці",
+      "cuisine": "modern",
+      "meal": ["breakfast"],
+      "servings": 1, "time_min": 10, "difficulty": "easy",
+      "ingredients": [
+        { "id": "oats", "g": 60 }, { "id": "milk_lactose_free", "g": 250 }, { "id": "cherries", "g": 100 },
+        { "id": "honey", "g": 8 }, { "id": "salt" }
+      ],
+      "steps": [
+        "Звари пластівці на молоці 5 хв.",
+        "Додай вишні, прогрій хвилину, полий медом."
+      ]
+    },
+    {
+      "id": "soy_milk_cocoa_banana",
+      "name": "Какао-смузі на соєвому молоці",
+      "cuisine": "modern",
+      "meal": ["snack"],
+      "servings": 1, "time_min": 5, "difficulty": "easy",
+      "ingredients": [
+        { "id": "soy_milk", "g": 250 }, { "id": "banana", "g": 100 }, { "id": "cocoa", "g": 8 }
+      ],
+      "steps": [
+        "Збий усе блендером."
+      ]
+    },
+    {
+      "id": "mussels_tomato_bread",
+      "name": "Мідії в томатному соусі з хлібом",
+      "cuisine": "european",
+      "meal": ["dinner"],
+      "servings": 2, "time_min": 20, "difficulty": "easy",
+      "ingredients": [
+        { "id": "mussels", "g": 300 }, { "id": "tomato_canned", "g": 300 }, { "id": "garlic", "g": 8 },
+        { "id": "olive_oil", "g": 10 }, { "id": "herbs", "g": 10 }, { "id": "bread_wholegrain", "g": 90 },
+        { "id": "chili" }
+      ],
+      "steps": [
+        "Прогрій часник і чилі на олії, додай томати й тушкуй 5 хв.",
+        "Поклади мідії, готуй 5 хв під кришкою.",
+        "Посип зеленню й подавай з хлібом."
+      ]
+    }
+  ]
+}

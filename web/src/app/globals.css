@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+/*
+  Дизайн-код: «Sunny kitchen» (Neo-retro, світла тема).
+  Теплий світлий фон, один яскраво-жовтий акцент, майже чорні кнопки-пігулки,
+  білі картки з м'якими заокругленнями й власною теплою тінню.
+  Стандартна палітра, радіуси й тіні Tailwind вимкнені: лише токени нижче.
+  Жовтий НІКОЛИ не йде текстом на світлому фоні (контраст) — тільки як заливка під темним текстом.
+*/
+@theme {
+  --color-*: initial;
+  --color-bg: #f6f4ee;
+  --color-surface: #fffdf8;
+  --color-surface-2: #f0ede4;
+  --color-line: #e9e5da;
+  --color-line-strong: #d6d0c1;
+  --color-text: #1c1b17;
+  --color-muted: #686456;
+  --color-faint: #7f7a6b;
+  --color-accent: #ffc928;
+  --color-accent-strong: #ffb800;
+  --color-accent-soft: #fff1c4;
+  --color-on-accent: #1c1b17;
+  --color-ink: #1c1b17;
+  --color-ink-hover: #3a382f;
+  --color-on-ink: #fffdf8;
+  --color-danger: #b02a14;
+  --color-danger-soft: #fde4de;
+  --color-protein: #ffc928;
+  --color-fat: #ff8a3d;
+  --color-carbs: #45b07c;
+
+  --radius-*: initial;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 999px;
+
+  --shadow-*: initial;
+  --shadow-card: 0 1px 2px rgb(60 48 10 / 0.05), 0 10px 28px -14px rgb(60 48 10 / 0.18);
+  --shadow-pop: 0 -6px 30px -12px rgb(60 48 10 / 0.22);
+  --shadow-button: 0 8px 18px -8px rgb(255 184 0 / 0.7);
+
+  --font-*: initial;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-display: var(--font-unbounded), var(--font-manrope), system-ui, sans-serif;
+
+  --text-*: initial;
+  --text-label: 0.75rem;
+  --text-label--line-height: 1.25;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.4;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5;
+  --text-lead: 1.125rem;
+  --text-lead--line-height: 1.35;
+  --text-title: 1.375rem;
+  --text-title--line-height: 1.2;
+  --text-display: 2rem;
+  --text-display--line-height: 1.08;
+  --text-hero: 2.75rem;
+  --text-hero--line-height: 1;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+/* Палітра ілюстрацій страв (components/dish-art) — лише для малюнків, не для інтерфейсу. */
+:root {
+  --food-plate: #fffdf8; --food-plate-in: #f6f1e6; --food-rim: #e4dccb; --food-bowl: #e9d6b4; --food-bowl-in: #dcc49c;
+  --food-shade: rgb(60 40 10 / 0.12);
+  --food-egg: #fffaf0; --food-yolk: #ffb627; --food-meat: #b8794a; --food-meat-light: #e6bd8c; --food-meat-dark: #7a4a33;
+  --food-patty: #8f5a3a; --food-fish-white: #efd8bd; --food-fish-red: #f08a64; --food-fish-silver: #aab6bd; --food-shrimp: #ff9a72;
+  --food-curd: #fbf6ea; --food-cream: #fdf9f0; --food-cheese: #ffd45c; --food-tofu: #f1e4c6; --food-beans: #9b3b2e;
+  --food-beans-light: #e8c07d; --food-lentils: #e0893e; --food-buckwheat: #8b5a35; --food-grain: #efe2c0; --food-oats: #e3cc98;
+  --food-pasta: #f4cf73; --food-bread: #c98a4a; --food-potato: #f3d27a; --food-broccoli: #4f9a4a; --food-cauliflower: #f1ebd2;
+  --food-zucchini: #8fbf5a; --food-cucumber: #6fb357; --food-pepper: #e9483b; --food-tomato: #e5483a; --food-carrot: #f28c28;
+  --food-onion: #e7c9df; --food-greens: #4f9e45; --food-cabbage: #c4df9c; --food-mushroom: #c8a27c; --food-eggplant: #5b3a6e;
+  --food-beet: #8e1f4c; --food-pumpkin: #f39a3d; --food-avocado: #a6c95a; --food-peas: #7cc35a; --food-apple: #e95b4f;
+  --food-banana: #f6e08a; --food-orange: #f7a334; --food-berry-blue: #4a5aa8; --food-berry-red: #e2394a; --food-raisin: #5a2f2a;
+  --food-nuts: #a5713f; --food-seeds: #3a3530; --food-cocoa: #6b4226; --food-honey: #f5b52e; --food-pancake: #eac27a;
+  --food-broth-gold: #f0c35e; --food-broth-red: #c8334a; --food-broth-green: #9cc25a; --food-light: rgb(255 255 255 / 0.55);
+}
+
+:root {
+  --duration-micro: 150ms;
+  --duration-base: 250ms;
+  --duration-layout: 400ms;
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-bg);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* У шарі base — щоб outline-none на полях усередині обгорток із власним фокусом працював. */
+@layer base {
+  :focus-visible {
+    outline: 2.5px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+/* Біла картка — основний контейнер інтерфейсу */
+@utility card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+/* Заголовки й великі цифри — Unbounded */
+@utility font-heading {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Класи нижче — у шарі components, щоб утиліти Tailwind (rounded-*, text-*) могли їх перевизначати. */
+@layer components {
+/* Дрібний підпис над блоком */
+.label {
+  font-size: var(--text-label);
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.num {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+/* Поява контенту знизу, по черзі через --i */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.reveal {
+  animation: rise 600ms var(--ease-out-expo) both;
+  animation-delay: calc(var(--i, 0) * 55ms);
+}
+
+@keyframes shimmer {
+  from { background-position: -200px 0; }
+  to { background-position: 200px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--color-surface-2) 0, var(--color-line) 80px, var(--color-surface-2) 160px);
+  background-size: 400px 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: var(--radius-sm);
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .skeleton { animation: none; }
+  *, *::before, *::after { transition-duration: 0ms !important; }
+}
