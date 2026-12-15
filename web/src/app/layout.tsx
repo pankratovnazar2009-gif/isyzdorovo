@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Manrope, Unbounded } from "next/font/google";
 import { Providers } from "@/components/providers";
+import { AppGate } from "@/features/install/app-gate";
 import "./globals.css";
 
 const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin", "cyrillic"] });
@@ -24,7 +25,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="uk" className={`${manrope.variable} ${unbounded.variable} antialiased`}>
       <body className="min-h-dvh">
-        <Providers>{children}</Providers>
+        <Providers>
+          <AppGate>{children}</AppGate>
+        </Providers>
       </body>
     </html>
   );

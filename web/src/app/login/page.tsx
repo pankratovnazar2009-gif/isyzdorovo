@@ -7,7 +7,7 @@ import { getAccountState } from "@/lib/server/session";
 // Сторінка залежить від сесії/параметрів запиту — рендериться на кожен запит.
 export const instant = false;
 
-const FACTS = ["50+ рецептів", "Під твою норму", "Без SMS"];
+const FACTS = ["195 рецептів", "Під твою норму", "Без SMS"];
 
 export default async function LoginPage() {
   const state = await getAccountState();

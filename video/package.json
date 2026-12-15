@@ -1,0 +1,19 @@
+{
+  "name": "tarilka-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Overview out/overview-1080.mp4 --codec h264 --crf 16",
+    "render:web": "remotion render src/index.ts Overview ../web/public/video/overview.mp4 --codec h264 --crf 25 --scale 0.6667"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.550",
+    "@remotion/google-fonts": "^4.0.550",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "typescript": "^7.0.2"
+  }
+}
