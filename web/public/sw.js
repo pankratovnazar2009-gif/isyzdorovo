@@ -12,8 +12,8 @@ self.addEventListener("push", (event) => {
   event.waitUntil(
     self.registration.showNotification(data.title, {
       body: data.body,
-      icon: "/pwa-icon/192",
-      badge: "/pwa-icon/96",
+      icon: "/icons/icon-192.png",
+      badge: "/icons/badge-96.png",
       tag: "daily-menu",
       data: { url: data.url },
     }),
