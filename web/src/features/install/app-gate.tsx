@@ -19,7 +19,7 @@ export function AppGate({ children }: { children: ReactNode }) {
     <>
       {mode !== "browser" && <div style={{ display: mode === "unknown" ? "none" : "contents" }}>{children}</div>}
       {mode === "browser" && <InstallLanding />}
-      {(mode === "unknown" || phase !== "done") && <SplashScreen leaving={mode === "standalone" && phase === "leaving"} />}
+      {(mode === "unknown" || (mode === "standalone" && phase !== "done")) && <SplashScreen leaving={mode === "standalone" && phase === "leaving"} />}
     </>
   );
 }
