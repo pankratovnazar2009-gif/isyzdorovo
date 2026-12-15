@@ -48,11 +48,38 @@ function fileStorage(path: string): Storage {
   };
 }
 
-/** Інтеграція Upstash у Vercel додає KV_REST_API_*; при ручному підключенні — UPSTASH_REDIS_REST_*. */
+/**
+ * Інтеграція Upstash у Vercel додає <ПРЕФІКС>_REST_API_URL/TOKEN (типово KV_…, але префікс можна змінити);
+ * при ручному підключенні — UPSTASH_REDIS_REST_URL/TOKEN. Шукаємо будь-яку пару з таким закінченням.
+ */
+function redisEnv(): { url: string; token: string } | null {
+  const pairs: [string, string][] = [
+    ["UPSTASH_REDIS_REST_URL", "UPSTASH_REDIS_REST_TOKEN"],
+    ["KV_REST_API_URL", "KV_REST_API_TOKEN"],
+    ...Object.keys(process.env)
+      .filter((k) => k.endsWith("_REST_API_URL") || k.endsWith("_REDIS_REST_URL"))
+      .map((k): [string, string] => [k, k.replace(/URL$/, "TOKEN")]),
+  ];
+  for (const [u, t] of pairs) {
+    const url = process.env[u];
+    const token = process.env[t];
+    if (url && token) return { url, token };
+  }
+  return null;
+}
+
+export type StorageStatus = { mode: "redis" | "file" | "missing"; redisLikeEnv: string[] };
+
+/** Для /api/health: лише назви змінних, без значень. */
+export function storageStatus(): StorageStatus {
+  const redisLikeEnv = Object.keys(process.env).filter((k) => /REDIS|KV_|UPSTASH/.test(k)).sort();
+  const mode = redisEnv() ? "redis" : process.env.VERCEL ? "missing" : "file";
+  return { mode, redisLikeEnv };
+}
+
 export function createStorage(): Storage {
-  const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (url && token) return redisStorage(url, token);
+  const redis = redisEnv();
+  if (redis) return redisStorage(redis.url, redis.token);
   if (process.env.VERCEL) {
     throw new Error("На Vercel потрібна база: підключи Upstash Redis (Storage → Upstash) і зроби Redeploy.");
   }
